@@ -34,7 +34,7 @@ Không có tài khoản. Không có quảng cáo. FreeLift không có quyền tr
 ## Nên biết
 
 - FreeLift hoạt động hoàn toàn ngoại tuyến.
-- Ứng dụng có tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**.
+- Ứng dụng có tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
 - Bạn có thể xuất bản sao lưu JSON bất cứ lúc nào trong **Cài đặt > Sao lưu**.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
 

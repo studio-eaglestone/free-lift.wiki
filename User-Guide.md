@@ -140,9 +140,9 @@ Pull-Up / 3x8 / bw / 90s
 - Write an exercise as `Exercise name / sets x reps / weight / increment / rest`. The increment and rest are optional.
 - Weight can be written as `20kg` or `45lb`. Use `bw` for bodyweight exercises.
 - For timed exercises, write the target in seconds, such as `3x30s`.
-- Built-in exercise IDs are `squat`, `bench`, `row`, `ohp`, and `deadlift`. You can also write a built-in exercise by its name or alias in Korean, English, or Vietnamese. Any other name becomes your own custom exercise.
+- Built-in exercise IDs are `squat`, `bench`, `row`, `ohp`, and `deadlift`. You can also write a built-in exercise by its name or alias in any bundled language. Any other name becomes your own custom exercise.
 - Lines that start with `#` are comments.
-- To show text in all three app languages, write `Korean | English | Vietnamese`.
+- To show text in more languages, put a locale tag before each part, such as `[en] Base 5×5 | [vi] 5×5 cơ bản`. Text without tags still reads in the older `Korean | English | Vietnamese` order.
 - Set workout frequency and warm-up display in **Settings**.
 
 Tap **Save** or **Save and start** when the program is ready. If a line has a mistake, FreeLift lists the lines to fix.
@@ -174,7 +174,7 @@ The **History** tab collects your progress in one place.
   <sub>Settings tab: language, weight unit, rest time, and warm-up.</sub>
 </p>
 
-- **Language:** English, 한국어, or Tiếng Việt. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language.
+- **Language:** English, 한국어, or Tiếng Việt. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language. If the phone language has no language pack, the app uses English.
 - **Weight unit:** kg or lb. This changes weights, weight increases, and the calculators.
 - **Default rest time:** choose how long the rest timer runs after a set.
 - **Loaded program settings:** turn **Show warm-up sets** on or off, and choose your **Workout schedule**.

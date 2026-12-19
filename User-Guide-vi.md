@@ -140,9 +140,9 @@ Pull-Up / 3x8 / bw / 90s
 - Viết bài tập theo dạng `Tên bài tập / số hiệp x số lần / mức tạ / mức tăng / nghỉ`. Mức tăng và thời gian nghỉ có thể bỏ trống.
 - Mức tạ viết `20kg` hoặc `45lb`. Dùng `bw` cho bài tập trọng lượng cơ thể.
 - Với bài tập tính giờ, viết mục tiêu bằng giây, ví dụ `3x30s`.
-- ID bài tập có sẵn là `squat`, `bench`, `row`, `ohp` và `deadlift`. Bạn cũng có thể viết bài tập có sẵn bằng tên hoặc tên gọi khác bằng tiếng Hàn, tiếng Anh hoặc tiếng Việt. Tên khác sẽ thành bài tập riêng của bạn.
+- ID bài tập có sẵn là `squat`, `bench`, `row`, `ohp` và `deadlift`. Bạn cũng có thể viết bài tập có sẵn bằng tên hoặc tên gọi khác trong bất kỳ gói ngôn ngữ nào. Tên khác sẽ thành bài tập riêng của bạn.
 - Dòng bắt đầu bằng `#` là chú thích.
-- Để hiển thị văn bản ở cả ba ngôn ngữ, viết `한국어 | English | Tiếng Việt`.
+- Để hiển thị văn bản ở nhiều ngôn ngữ, đặt thẻ ngôn ngữ trước mỗi phần, ví dụ `[en] Base 5×5 | [vi] 5×5 cơ bản`. Văn bản không có thẻ vẫn đọc theo thứ tự cũ `Korean | English | Vietnamese`.
 - Đặt tần suất tập và hiển thị khởi động trong **Cài đặt**.
 
 Nhấn **Lưu** hoặc **Lưu và bắt đầu** khi chương trình đã sẵn sàng. Nếu có dòng sai, FreeLift liệt kê các dòng cần sửa.
@@ -174,7 +174,7 @@ Tab **Lịch sử** tập hợp tiến độ của bạn ở một nơi.
   <sub>Tab Cài đặt: ngôn ngữ, đơn vị tạ, thời gian nghỉ và khởi động.</sub>
 </p>
 
-- **Ngôn ngữ:** English, 한국어 hoặc Tiếng Việt. Nhấn dòng ngôn ngữ để mở bảng chọn có tìm kiếm. Chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại.
+- **Ngôn ngữ:** English, 한국어 hoặc Tiếng Việt. Nhấn dòng ngôn ngữ để mở bảng chọn có tìm kiếm. Chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Nếu ngôn ngữ điện thoại không được hỗ trợ, ứng dụng dùng tiếng Anh.
 - **Đơn vị tạ:** kg hoặc lb. Thay đổi áp dụng cho mức tạ, mức tăng và máy tính.
 - **Thời gian nghỉ mặc định:** chọn thời gian hẹn giờ nghỉ chạy sau mỗi hiệp.
 - **Cài đặt chương trình đang dùng:** bật hoặc tắt **Hiển thị hiệp khởi động** và chọn **Lịch tập**.

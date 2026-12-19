@@ -53,7 +53,7 @@ Hãy kiểm tra các điểm sau:
 
 ## FreeLift hỗ trợ ngôn ngữ và đơn vị nào?
 
-FreeLift có tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể đổi ngôn ngữ trong **Cài đặt > Ngôn ngữ** hoặc chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Mức tạ hiển thị theo kg hoặc lb trong **Cài đặt > Đơn vị tạ**.
+FreeLift có tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể đổi ngôn ngữ trong **Cài đặt > Ngôn ngữ** hoặc chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Nếu ngôn ngữ điện thoại không được hỗ trợ, FreeLift dùng tiếng Anh. Mức tạ hiển thị theo kg hoặc lb trong **Cài đặt > Đơn vị tạ**.
 
 ## Làm sao cập nhật FreeLift?
 

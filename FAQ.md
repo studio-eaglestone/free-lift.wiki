@@ -53,7 +53,7 @@ Check these points:
 
 ## Which languages and units does FreeLift support?
 
-FreeLift is available in English, Korean, and Vietnamese. You can change the language in **Settings > Language** or choose **Follow system language** to use your phone language. Weights can be shown in kg or lb in **Settings > Weight unit**.
+FreeLift is available in English, Korean, and Vietnamese. You can change the language in **Settings > Language** or choose **Follow system language** to use your phone language. If your phone language has no language pack, FreeLift uses English. Weights can be shown in kg or lb in **Settings > Weight unit**.
 
 ## How do I update FreeLift?
 

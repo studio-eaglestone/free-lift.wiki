@@ -34,7 +34,7 @@ There is no account. There are no ads. FreeLift has no internet permission, so y
 ## Good to know
 
 - FreeLift works fully offline.
-- The app is available in English, Korean, and Vietnamese. You can follow the phone language or choose one in **Settings > Language**.
+- The app is available in English, Korean, and Vietnamese. You can follow the phone language or choose one in **Settings > Language**. Unsupported phone languages use English.
 - You can export a JSON backup at any time from **Settings > Backup**.
 - FreeLift is not a medical device. Talk to a doctor before you start a program if you have pain or a health condition.
 
