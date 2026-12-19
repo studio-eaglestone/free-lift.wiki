@@ -65,7 +65,7 @@ No. FreeLift is a workout log, not a medical device, and it does not give medica
 
 ## How do I report a bug or request a feature?
 
-Use [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). For security problems, follow [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/SECURITY.md) instead of opening a public issue.
+Use [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). The repository is public and Issues are enabled, so anyone with a GitHub account can open an issue. Include the app version, Android version, and steps to reproduce a bug. For security problems, follow [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/SECURITY.md) instead of opening a public issue.
 
 ---
 

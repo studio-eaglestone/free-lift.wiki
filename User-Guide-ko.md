@@ -18,6 +18,11 @@
 
 FreeLift를 처음 열면 환영 화면에서 언어를 고를 수 있습니다. 언어 버튼을 누르면 언어 선택 창이 열립니다. 언어 이름으로 검색할 수 있고, **시스템 언어 따르기**를 고르면 휴대폰 언어를 따릅니다. 나중에 **설정 > 언어**에서 바꿀 수 있습니다.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/06-language-ko.png" width="300" alt="검색과 시스템 언어 따르기가 있는 FreeLift 언어 선택 창"><br>
+  <sub>언어 선택: 언어를 검색하거나 휴대폰 언어를 따를 수 있습니다.</sub>
+</p>
+
 **내 시작 무게 찾기**를 고르면 주요 운동의 시작 무게를 추천해 줍니다. 설정은 다음을 묻습니다.
 
 - 운동 경험,

@@ -18,6 +18,11 @@ Hướng dẫn này mô tả bốn tab của FreeLift, từ lần đầu mở �
 
 Khi bạn mở FreeLift lần đầu, màn hình chào mừng cho phép chọn ngôn ngữ. Nhấn nút ngôn ngữ để mở bảng chọn ngôn ngữ. Bạn có thể tìm theo tên ngôn ngữ và chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Bạn có thể đổi sau trong **Cài đặt > Ngôn ngữ**.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/06-language-vi.png" width="300" alt="Bảng chọn ngôn ngữ FreeLift với tìm kiếm và Theo ngôn ngữ hệ thống"><br>
+  <sub>Chọn ngôn ngữ: tìm ngôn ngữ hoặc theo ngôn ngữ điện thoại.</sub>
+</p>
+
 Chọn **Tìm mức tạ bắt đầu** để nhận gợi ý mức tạ cho các bài tập chính. Phần thiết lập hỏi về:
 
 - kinh nghiệm tập luyện của bạn,

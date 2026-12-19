@@ -8,6 +8,14 @@ FreeLift는 광고 없는 무료 Android 근력 운동 기록 앱입니다. 프�
 
 **FreeLift 내려받기:** [최신 릴리스](https://github.com/studio-eaglestone/free-lift/releases/latest)
 
+## 다른 언어 사용 안내
+
+| 언어 | 설명서 페이지 |
+| --- | --- |
+| English | [Home](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [Install](https://github.com/studio-eaglestone/free-lift/wiki/Install) · [User Guide](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [FAQ](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) |
+| 한국어 | [홈](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) |
+| Tiếng Việt | [Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) · [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) |
+
 ## 설명서 목차
 
 - [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) — 요구 사항, 다운로드, 설치 방법.

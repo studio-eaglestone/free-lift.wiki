@@ -8,6 +8,14 @@ Không có tài khoản. Không có quảng cáo. FreeLift không có quyền tr
 
 **Tải FreeLift:** [Bản phát hành mới nhất](https://github.com/studio-eaglestone/free-lift/releases/latest)
 
+## Ngôn ngữ khác
+
+| Ngôn ngữ | Trang hướng dẫn |
+| --- | --- |
+| English | [Home](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [Install](https://github.com/studio-eaglestone/free-lift/wiki/Install) · [User Guide](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [FAQ](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) |
+| 한국어 | [홈](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) |
+| Tiếng Việt | [Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) · [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) |
+
 ## Mục lục
 
 - [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) — Yêu cầu, tải xuống và các bước cài đặt.

@@ -8,6 +8,14 @@ There is no account. There are no ads. FreeLift has no internet permission, so y
 
 **Download FreeLift:** [Latest release](https://github.com/studio-eaglestone/free-lift/releases/latest)
 
+## Languages
+
+| Language | Manual pages |
+| --- | --- |
+| English | [Home](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [Install](https://github.com/studio-eaglestone/free-lift/wiki/Install) · [User Guide](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [FAQ](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) |
+| 한국어 | [홈](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) |
+| Tiếng Việt | [Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) · [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) |
+
 ## Manual contents
 
 - [Install](https://github.com/studio-eaglestone/free-lift/wiki/Install) — Requirements, download, and installation steps.

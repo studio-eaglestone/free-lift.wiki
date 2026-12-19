@@ -18,6 +18,11 @@ This guide covers the four tabs in FreeLift, from first launch to backups.
 
 When you open FreeLift for the first time, the welcome screen lets you choose your language. Tap the language button to open the language picker. You can search by language name and choose **Follow system language** to use your phone language. You can change it later in **Settings > Language**.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/06-language-en.png" width="300" alt="FreeLift language picker with search, Follow system language, and the language list"><br>
+  <sub>Language picker: search languages or follow your phone language.</sub>
+</p>
+
 Choose **Find my starting weights** to get weight suggestions for the main lifts. The setup asks about:
 
 - your lifting experience,
