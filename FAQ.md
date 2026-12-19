@@ -1,0 +1,70 @@
+# FAQ
+
+## Is FreeLift free?
+
+Yes. FreeLift is completely free. There are no accounts, ads, or paid tiers.
+
+## Does FreeLift need an internet connection?
+
+No. FreeLift runs fully on your phone and has no internet permission. It only reads or writes a file when you choose to export a backup or import history.
+
+## Where is my data stored?
+
+Your records, profile, weights, programs, and settings are stored on your phone in FreeLift's private app storage. Nothing is sent to a server. If you uninstall FreeLift or reset app data, export a backup first.
+
+## How do I move my data to a new phone?
+
+1. On the old phone, open **Settings > Backup** and tap **Export JSON**.
+2. Save the backup file somewhere you can open on the new phone.
+3. On the new phone, install FreeLift, open **Settings > Backup**, tap **Import history**, and pick the backup file.
+
+A FreeLift backup replaces your current saved data with the backup.
+
+## Can I sync FreeLift between phones?
+
+There is no account or cloud sync. Use **Export JSON** and **Import history** to move your data.
+
+## Can I import history from another app?
+
+Yes. **Settings > Backup > Import history** accepts workout history in CSV or JSON format exported from another app. FreeLift detects the format automatically and skips sessions that already exist.
+
+## Why did my weight not go up?
+
+The next weight goes up when you complete all sets of an exercise and do not mark it as failed. If a set fails, the next workout repeats the same weight. If an exercise fails three workouts in a row, FreeLift lowers the next weight by 10% (a deload). Bodyweight exercises add 1 rep after a success, and timed exercises add 5 seconds.
+
+## Why can't I switch programs?
+
+You cannot switch to another program after you record a set or a failed exercise in the current workout. Finish the workout first. If you started a workout by mistake, cancel it.
+
+## How do I create my own program?
+
+Open the **Programs** tab and tap **Create a program**. You can also open a built-in program and tap **Copy and edit**. The editor includes **Syntax help**. See [Custom programs](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide#custom-programs) in the User Guide.
+
+## Why didn't I get a workout reminder?
+
+Check these points:
+
+- **Get workout reminders** is on in **Settings > Workout reminder**, and a reminder time is selected.
+- Your workout schedule includes today.
+- You have not already finished or started a workout today. FreeLift skips the reminder on those days.
+- On Android 13 or newer, notifications are allowed for FreeLift in device settings.
+
+## Which languages and units does FreeLift support?
+
+FreeLift is available in English and Korean. You can change the language in **Settings > Language**. Weights can be shown in kg or lb in **Settings > Weight unit**.
+
+## How do I update FreeLift?
+
+FreeLift is not in an app store. New versions are published on the [Releases page](https://github.com/studio-eaglestone/free-lift/releases). Open the latest release and install the newest APK. Early `v0.x` releases are marked **Pre-release**.
+
+## Is FreeLift a medical device?
+
+No. FreeLift is a workout log, not a medical device, and it does not give medical advice. Talk to a doctor before you start a program if you have pain or a health condition.
+
+## How do I report a bug or request a feature?
+
+Use [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). For security problems, follow [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/SECURITY.md) instead of opening a public issue.
+
+---
+
+[Back to Home](https://github.com/studio-eaglestone/free-lift/wiki/Home)
