@@ -147,7 +147,7 @@ The **History** tab collects your progress in one place.
 - **Default rest time:** choose how long the rest timer runs after a set.
 - **Loaded program settings:** turn **Show warm-up sets** on or off, and choose your **Workout schedule**.
   - With **Pick weekdays**, select the days you train.
-  - With **Use an interval**, choose the number of days between workouts. One rest day means every other day.
+  - With **Use an interval**, choose **Every day**, **Every other day (1 rest day)**, or the number of rest days between workouts.
   - The next workout date updates right away.
 - **Exercise weights:** adjust your current weight for each exercise. The change applies to the calculators and future increases.
 - **Workout reminder:** turn on **Get workout reminders** and choose a reminder time. FreeLift sends one local reminder on a workout day. It skips the reminder if you already trained or started a workout that day. On Android 13 and newer, allow notifications when asked.
@@ -163,6 +163,8 @@ Open **Settings > Backup** to manage your data.
 - **Import history** opens a file picker. Pick a FreeLift backup or a workout history file in CSV or JSON format exported from another app. FreeLift detects the format automatically.
   - A FreeLift backup restores your saved data. It replaces the app data you have now.
   - A CSV or JSON history file adds workouts to your history and skips sessions that already exist.
+
+Language, weight unit, default rest time, warm-up display, and workout reminder settings are not included in the JSON backup. After you restore a backup on a new phone, set them again in Settings.
 
 If a file cannot be read, FreeLift shows **Could not read the history file.**
 

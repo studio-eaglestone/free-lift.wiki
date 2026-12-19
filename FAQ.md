@@ -18,7 +18,7 @@ Your records, profile, weights, programs, and settings are stored on your phone 
 2. Save the backup file somewhere you can open on the new phone.
 3. On the new phone, install FreeLift, open **Settings > Backup**, tap **Import history**, and pick the backup file.
 
-A FreeLift backup replaces your current saved data with the backup.
+A FreeLift backup replaces your current saved data with the backup. Language, weight unit, default rest time, warm-up display, and workout reminder settings are not in the backup, so set them again on the new phone.
 
 ## Can I sync FreeLift between phones?
 
