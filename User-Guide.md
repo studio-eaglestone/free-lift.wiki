@@ -34,6 +34,11 @@ FreeLift is not a medical device. Talk to a doctor before you start a program if
 
 The **Workout** tab shows your current program, your next workout day and date, and the exercises for that day with sets, reps, and target weights.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/01-workout.png" width="300" alt="FreeLift Workout tab with a completed set and the rest timer running"><br>
+  <sub>Workout tab: log a set and the rest timer starts.</sub>
+</p>
+
 ### Log a workout
 
 1. Tap **Start workout**.
@@ -44,6 +49,11 @@ The **Workout** tab shows your current program, your next workout day and date, 
 If you finish with some sets not complete, FreeLift asks you to confirm. Those sets are recorded as failed.
 
 After you finish, the **Workout complete** summary shows which exercises went up, failed, or deloaded, the next workout, and any new badges.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/04-summary.png" width="300" alt="FreeLift Workout complete summary with next weights and the next workout"><br>
+  <sub>Workout complete: see your next weights, deloads, and the next workout.</sub>
+</p>
 
 To start over by mistake, tap **Cancel workout**. Your sets and warm-up progress from that workout are not saved.
 
@@ -77,6 +87,11 @@ The **12-week starter block** card tracks your first 36 workouts. It shows the c
 ## Programs tab
 
 The **Programs** tab shows your current program and the built-in programs.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/03-programs.png" width="300" alt="FreeLift Programs tab listing five built-in programs"><br>
+  <sub>Programs tab: five built-in programs and your own programs.</sub>
+</p>
 
 ### Built-in programs
 
@@ -131,6 +146,11 @@ Your own programs appear under **My programs**. You can edit or delete them. Del
 
 The **History** tab collects your progress in one place.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/02-history.png" width="300" alt="FreeLift History tab with streak, total volume, Big 3 total, and weekly report"><br>
+  <sub>History tab: streak, Big 3 total, weekly report, and more.</sub>
+</p>
+
 - **Progress summary:** your weekly streak, workouts this week, days together, total workouts, total volume, and goal hits in the last 4 weeks.
 - **Weekly report:** sessions and volume for this week and last week, with the change from last week.
 - **Goal weights:** tap **Manage goals**, choose an exercise, and set a target weight. FreeLift shows your progress toward the goal.
@@ -141,6 +161,11 @@ The **History** tab collects your progress in one place.
 - **Recent workouts:** your latest sessions appear first. Scroll to load older sessions, or search by exercise or date. Tap a workout to see its total volume, duration, sets, and each exercise's result.
 
 ## Settings tab
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/05-settings.png" width="300" alt="FreeLift Settings tab with language, weight unit, rest time, and warm-up options"><br>
+  <sub>Settings tab: language, weight unit, rest time, warm-up, and backups.</sub>
+</p>
 
 - **Language:** English or 한국어.
 - **Weight unit:** kg or lb. This changes weights, weight increases, and the calculators.
