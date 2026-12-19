@@ -125,14 +125,14 @@ name: 나만의 프로그램
 description: 주 3회 하는 내 운동
 
 ## 운동 A
-Squat / 5x5 / 20kg / +2.5kg / 180s
-Bench Press / 5x5 / 20kg
+squat / 5x5 / 20kg / +2.5kg / 180s
+bench / 5x5 / 20kg
 Plank / 3x30s / 60s
 
 ## 운동 B
-Squat / 5x5 / 20kg
-Overhead Press / 5x5 / 20kg
-Deadlift / 1x5 / 40kg
+squat / 5x5 / 20kg
+ohp / 5x5 / 20kg
+deadlift / 1x5 / 40kg
 Pull-Up / 3x8 / bw / 90s
 ```
 
@@ -140,7 +140,7 @@ Pull-Up / 3x8 / bw / 90s
 - 운동은 `운동 이름 / 세트 x 횟수 / 무게 / 증량 / 휴식` 순서로 씁니다. 증량과 휴식은 생략할 수 있습니다.
 - 무게는 `20kg` 또는 `45lb`로 씁니다. 맨몸 운동은 `bw`를 씁니다.
 - 시간 운동은 목표를 초로 씁니다. 예: `3x30s`.
-- 내장 운동 이름은 `Squat`, `Bench Press`, `Barbell Row`, `Overhead Press`, `Deadlift`입니다. 다른 이름은 내 운동으로 추가됩니다.
+- 내장 운동 ID는 `squat`, `bench`, `row`, `ohp`, `deadlift`입니다. 내장 운동은 ID 대신 한국어·영어·베트남어 이름(별칭 포함)으로도 쓸 수 있습니다. 다른 이름은 내 운동으로 추가됩니다.
 - `#`으로 시작하는 줄은 주석입니다.
 - 세 언어로 함께 표시하려면 `한국어 | English | Tiếng Việt` 순서로 씁니다.
 - 운동 빈도와 웜업 표시는 **설정**에서 정합니다.

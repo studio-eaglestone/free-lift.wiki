@@ -125,14 +125,14 @@ name: Chương trình của tôi
 description: Chương trình tập 3 buổi mỗi tuần của tôi
 
 ## Buổi A
-Squat / 5x5 / 20kg / +2.5kg / 180s
-Bench Press / 5x5 / 20kg
+squat / 5x5 / 20kg / +2.5kg / 180s
+bench / 5x5 / 20kg
 Plank / 3x30s / 60s
 
 ## Buổi B
-Squat / 5x5 / 20kg
-Overhead Press / 5x5 / 20kg
-Deadlift / 1x5 / 40kg
+squat / 5x5 / 20kg
+ohp / 5x5 / 20kg
+deadlift / 1x5 / 40kg
 Pull-Up / 3x8 / bw / 90s
 ```
 
@@ -140,7 +140,7 @@ Pull-Up / 3x8 / bw / 90s
 - Viết bài tập theo dạng `Tên bài tập / số hiệp x số lần / mức tạ / mức tăng / nghỉ`. Mức tăng và thời gian nghỉ có thể bỏ trống.
 - Mức tạ viết `20kg` hoặc `45lb`. Dùng `bw` cho bài tập trọng lượng cơ thể.
 - Với bài tập tính giờ, viết mục tiêu bằng giây, ví dụ `3x30s`.
-- Tên bài tập có sẵn là `Squat`, `Bench Press`, `Barbell Row`, `Overhead Press` và `Deadlift`. Tên khác sẽ thành bài tập riêng của bạn.
+- ID bài tập có sẵn là `squat`, `bench`, `row`, `ohp` và `deadlift`. Bạn cũng có thể viết bài tập có sẵn bằng tên hoặc tên gọi khác bằng tiếng Hàn, tiếng Anh hoặc tiếng Việt. Tên khác sẽ thành bài tập riêng của bạn.
 - Dòng bắt đầu bằng `#` là chú thích.
 - Để hiển thị văn bản ở cả ba ngôn ngữ, viết `한국어 | English | Tiếng Việt`.
 - Đặt tần suất tập và hiển thị khởi động trong **Cài đặt**.

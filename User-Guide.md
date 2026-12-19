@@ -125,14 +125,14 @@ name: My Program
 description: My three-day-a-week workout
 
 ## Workout A
-Squat / 5x5 / 20kg / +2.5kg / 180s
-Bench Press / 5x5 / 20kg
+squat / 5x5 / 20kg / +2.5kg / 180s
+bench / 5x5 / 20kg
 Plank / 3x30s / 60s
 
 ## Workout B
-Squat / 5x5 / 20kg
-Overhead Press / 5x5 / 20kg
-Deadlift / 1x5 / 40kg
+squat / 5x5 / 20kg
+ohp / 5x5 / 20kg
+deadlift / 1x5 / 40kg
 Pull-Up / 3x8 / bw / 90s
 ```
 
@@ -140,7 +140,7 @@ Pull-Up / 3x8 / bw / 90s
 - Write an exercise as `Exercise name / sets x reps / weight / increment / rest`. The increment and rest are optional.
 - Weight can be written as `20kg` or `45lb`. Use `bw` for bodyweight exercises.
 - For timed exercises, write the target in seconds, such as `3x30s`.
-- Built-in exercise names are `Squat`, `Bench Press`, `Barbell Row`, `Overhead Press`, and `Deadlift`. Any other name becomes your own custom exercise.
+- Built-in exercise IDs are `squat`, `bench`, `row`, `ohp`, and `deadlift`. You can also write a built-in exercise by its name or alias in Korean, English, or Vietnamese. Any other name becomes your own custom exercise.
 - Lines that start with `#` are comments.
 - To show text in all three app languages, write `Korean | English | Vietnamese`.
 - Set workout frequency and warm-up display in **Settings**.
