@@ -52,7 +52,7 @@ After you finish, the **Workout complete** summary shows which exercises went up
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/04-summary.png" width="300" alt="FreeLift Workout complete summary with next weights and the next workout"><br>
-  <sub>Workout complete: see your next weights, deloads, and the next workout.</sub>
+  <sub>Workout complete: see your next weights and the next workout.</sub>
 </p>
 
 To start over by mistake, tap **Cancel workout**. Your sets and warm-up progress from that workout are not saved.
@@ -90,7 +90,7 @@ The **Programs** tab shows your current program and the built-in programs.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/03-programs.png" width="300" alt="FreeLift Programs tab listing five built-in programs"><br>
-  <sub>Programs tab: five built-in programs and your own programs.</sub>
+  <sub>Programs tab: five built-in programs.</sub>
 </p>
 
 ### Built-in programs
@@ -164,7 +164,7 @@ The **History** tab collects your progress in one place.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/05-settings.png" width="300" alt="FreeLift Settings tab with language, weight unit, rest time, and warm-up options"><br>
-  <sub>Settings tab: language, weight unit, rest time, warm-up, and backups.</sub>
+  <sub>Settings tab: language, weight unit, rest time, and warm-up.</sub>
 </p>
 
 - **Language:** English or 한국어.
