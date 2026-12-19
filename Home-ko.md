@@ -1,0 +1,33 @@
+# FreeLift 사용 설명서
+
+**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi)
+
+FreeLift는 광고 없는 무료 Android 근력 운동 기록 앱입니다. 프로그램, 세트, 휴식 타이머, 플레이트 계산기, 성장 기록을 모두 휴대폰에 저장합니다.
+
+계정이 없습니다. 광고도 없습니다. FreeLift에는 인터넷 권한이 없으므로 기록은 기기에만 남습니다.
+
+**FreeLift 내려받기:** [최신 릴리스](https://github.com/studio-eaglestone/free-lift/releases/latest)
+
+## 설명서 목차
+
+- [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) — 요구 사항, 다운로드, 설치 방법.
+- [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) — 첫 실행, 운동, 프로그램, 기록, 설정, 백업.
+- [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) — 데이터, 개인정보, 알림, 업데이트에 관한 질문.
+
+## 한눈에 보기
+
+| 탭 | 하는 일 |
+| --- | --- |
+| **운동** | 다음 운동을 시작하고, 세트를 기록하고, 휴식 타이머와 계산기를 쓰고, 다음 목표 무게를 확인합니다. |
+| **프로그램** | 기본 프로그램 다섯 개 중 하나를 고르거나 직접 만듭니다. |
+| **기록** | 연속 기록, 총 볼륨, 3대 합계, 주간 리포트, 목표, 달력, 그래프, 배지, 지난 운동을 봅니다. |
+| **설정** | 언어, 무게 단위, 휴식 시간, 웜업 표시, 운동 일정, 알림, 현재 무게, 백업을 바꿉니다. |
+
+## 알아 두세요
+
+- FreeLift는 인터넷 없이 완전히 동작합니다.
+- 앱은 한국어, 영어, 베트남어를 지원합니다. **설정 > 언어**에서 언어를 고르거나 휴대폰 언어를 따르게 할 수 있습니다.
+- **설정 > 백업**에서 언제든 JSON 백업을 내보낼 수 있습니다.
+- FreeLift는 의료기기가 아닙니다. 통증이나 질환이 있으면 운동 전에 의사와 상담하세요.
+
+**프로젝트와 소스 코드:** [github.com/studio-eaglestone/free-lift](https://github.com/studio-eaglestone/free-lift)

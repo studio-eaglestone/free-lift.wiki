@@ -1,5 +1,7 @@
 # User Guide
 
+**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi)
+
 This guide covers the four tabs in FreeLift, from first launch to backups.
 
 **Contents**
@@ -14,7 +16,7 @@ This guide covers the four tabs in FreeLift, from first launch to backups.
 
 ## First launch
 
-When you open FreeLift for the first time, the welcome screen lets you choose your language. You can change it later in **Settings > Language**.
+When you open FreeLift for the first time, the welcome screen lets you choose your language. Tap the language button to open the language picker. You can search by language name and choose **Follow system language** to use your phone language. You can change it later in **Settings > Language**.
 
 Choose **Find my starting weights** to get weight suggestions for the main lifts. The setup asks about:
 
@@ -135,7 +137,7 @@ Pull-Up / 3x8 / bw / 90s
 - For timed exercises, write the target in seconds, such as `3x30s`.
 - Built-in exercise names are `Squat`, `Bench Press`, `Barbell Row`, `Overhead Press`, and `Deadlift`. Any other name becomes your own custom exercise.
 - Lines that start with `#` are comments.
-- To show text in both app languages, write `Korean | English`.
+- To show text in all three app languages, write `Korean | English | Vietnamese`.
 - Set workout frequency and warm-up display in **Settings**.
 
 Tap **Save** or **Save and start** when the program is ready. If a line has a mistake, FreeLift lists the lines to fix.
@@ -167,7 +169,7 @@ The **History** tab collects your progress in one place.
   <sub>Settings tab: language, weight unit, rest time, and warm-up.</sub>
 </p>
 
-- **Language:** English or 한국어.
+- **Language:** English, 한국어, or Tiếng Việt. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language.
 - **Weight unit:** kg or lb. This changes weights, weight increases, and the calculators.
 - **Default rest time:** choose how long the rest timer runs after a set.
 - **Loaded program settings:** turn **Show warm-up sets** on or off, and choose your **Workout schedule**.

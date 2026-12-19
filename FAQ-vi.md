@@ -1,0 +1,72 @@
+# Câu hỏi thường gặp
+
+**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) · Tiếng Việt
+
+## FreeLift có miễn phí không?
+
+Có. FreeLift hoàn toàn miễn phí. Không có tài khoản, quảng cáo hay gói trả phí.
+
+## FreeLift có cần kết nối internet không?
+
+Không. FreeLift hoạt động hoàn toàn trên điện thoại và không có quyền internet. Ứng dụng chỉ đọc hoặc ghi tệp khi bạn chọn xuất bản sao lưu hoặc nhập lịch sử.
+
+## Dữ liệu của tôi được lưu ở đâu?
+
+Lịch sử, hồ sơ, mức tạ, chương trình và cài đặt được lưu trong vùng lưu trữ riêng của ứng dụng FreeLift trên điện thoại. Không có dữ liệu nào được gửi lên máy chủ. Nếu bạn gỡ FreeLift hoặc đặt lại dữ liệu ứng dụng, hãy xuất bản sao lưu trước.
+
+## Làm sao chuyển dữ liệu sang điện thoại mới?
+
+1. Trên điện thoại cũ, mở **Cài đặt > Sao lưu** và nhấn **Xuất JSON**.
+2. Lưu tệp sao lưu vào nơi bạn có thể mở trên điện thoại mới.
+3. Trên điện thoại mới, cài FreeLift, mở **Cài đặt > Sao lưu**, nhấn **Nhập lịch sử** và chọn tệp sao lưu.
+
+Bản sao lưu FreeLift thay thế dữ liệu hiện tại bằng nội dung sao lưu. Ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập không có trong bản sao lưu, nên hãy đặt lại trên điện thoại mới.
+
+## Tôi có thể đồng bộ FreeLift giữa các điện thoại không?
+
+Không có tài khoản hay đồng bộ đám mây. Hãy dùng **Xuất JSON** và **Nhập lịch sử** để chuyển dữ liệu.
+
+## Tôi có thể nhập lịch sử từ ứng dụng khác không?
+
+Có. **Cài đặt > Sao lưu > Nhập lịch sử** nhận lịch sử tập dạng CSV hoặc JSON xuất từ ứng dụng khác. FreeLift tự nhận diện định dạng và bỏ qua các buổi tập đã có.
+
+## Vì sao mức tạ của tôi không tăng?
+
+Mức tạ tiếp theo tăng khi bạn hoàn thành mọi hiệp của một bài tập và không đánh dấu thất bại. Nếu một hiệp thất bại, buổi tập tiếp theo lặp lại mức tạ đó. Nếu một bài tập thất bại ba buổi liên tiếp, FreeLift giảm 10% mức tạ tiếp theo (giảm tạ). Bài tập trọng lượng cơ thể tăng 1 lần lặp mỗi khi thành công, bài tập tính giờ tăng 5 giây.
+
+## Vì sao tôi không đổi được chương trình?
+
+Bạn không thể chuyển sang chương trình khác sau khi đã ghi một hiệp hoặc đánh dấu thất bại trong buổi tập hiện tại. Hãy kết thúc buổi tập trước. Nếu bạn bắt đầu nhầm, hãy hủy buổi tập.
+
+## Làm sao tạo chương trình của riêng tôi?
+
+Mở tab **Chương trình** và nhấn **Tạo chương trình mới**. Bạn cũng có thể mở chương trình có sẵn và nhấn **Sao chép và sửa**. Trình soạn thảo có **Xem cú pháp**. Xem [Chương trình tự tạo](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi#chương-trình-tự-tạo) trong Hướng dẫn sử dụng.
+
+## Vì sao tôi không nhận được nhắc tập?
+
+Hãy kiểm tra các điểm sau:
+
+- **Nhận nhắc tập** đang bật trong **Cài đặt > Nhắc tập** và đã chọn giờ nhắc.
+- Lịch tập của bạn có hôm nay.
+- Hôm nay bạn chưa hoàn thành hoặc bắt đầu buổi tập. FreeLift không gửi nhắc trong những ngày đó.
+- Trên Android 13 trở lên, thông báo cho FreeLift đã được cho phép trong cài đặt thiết bị.
+
+## FreeLift hỗ trợ ngôn ngữ và đơn vị nào?
+
+FreeLift có tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể đổi ngôn ngữ trong **Cài đặt > Ngôn ngữ** hoặc chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Mức tạ hiển thị theo kg hoặc lb trong **Cài đặt > Đơn vị tạ**.
+
+## Làm sao cập nhật FreeLift?
+
+FreeLift không có trên cửa hàng ứng dụng. Phiên bản mới được đăng trên [trang Releases](https://github.com/studio-eaglestone/free-lift/releases). Mở bản phát hành mới nhất và cài APK mới nhất. Các bản `v0.x` đầu được đánh dấu **Pre-release**.
+
+## FreeLift có phải thiết bị y tế không?
+
+Không. FreeLift là ứng dụng ghi chép buổi tập, không phải thiết bị y tế và không đưa ra lời khuyên y khoa. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
+
+## Làm sao báo lỗi hoặc đề xuất tính năng?
+
+Dùng [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). Với vấn đề bảo mật, hãy làm theo [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/SECURITY.md) thay vì mở issue công khai.
+
+---
+
+[Quay lại Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi)

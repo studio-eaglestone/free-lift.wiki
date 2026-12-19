@@ -1,5 +1,7 @@
 # Install
 
+**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi)
+
 FreeLift is available for Android 8.0 and newer. It is not in an app store. You install it directly from GitHub Releases.
 
 ## Requirements

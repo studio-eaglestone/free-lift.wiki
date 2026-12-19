@@ -1,5 +1,7 @@
 # FAQ
 
+**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi)
+
 ## Is FreeLift free?
 
 Yes. FreeLift is completely free. There are no accounts, ads, or paid tiers.
@@ -51,7 +53,7 @@ Check these points:
 
 ## Which languages and units does FreeLift support?
 
-FreeLift is available in English and Korean. You can change the language in **Settings > Language**. Weights can be shown in kg or lb in **Settings > Weight unit**.
+FreeLift is available in English, Korean, and Vietnamese. You can change the language in **Settings > Language** or choose **Follow system language** to use your phone language. Weights can be shown in kg or lb in **Settings > Weight unit**.
 
 ## How do I update FreeLift?
 

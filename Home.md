@@ -1,6 +1,6 @@
 # FreeLift User Manual
 
-**Language:** English
+**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi)
 
 FreeLift is a free, ad-free strength training log for Android. It keeps your program, sets, rest timer, plate calculator, and progress on your phone.
 
@@ -26,7 +26,7 @@ There is no account. There are no ads. FreeLift has no internet permission, so y
 ## Good to know
 
 - FreeLift works fully offline.
-- The app is available in English and Korean.
+- The app is available in English, Korean, and Vietnamese. You can follow the phone language or choose one in **Settings > Language**.
 - You can export a JSON backup at any time from **Settings > Backup**.
 - FreeLift is not a medical device. Talk to a doctor before you start a program if you have pain or a health condition.
 

@@ -1,0 +1,209 @@
+# Hướng dẫn sử dụng
+
+**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · Tiếng Việt
+
+Hướng dẫn này mô tả bốn tab của FreeLift, từ lần đầu mở ứng dụng đến sao lưu.
+
+**Mục lục**
+
+- [Lần đầu mở ứng dụng](#lần-đầu-mở-ứng-dụng)
+- [Tab Buổi tập](#tab-buổi-tập)
+- [Tab Chương trình](#tab-chương-trình)
+- [Tab Lịch sử](#tab-lịch-sử)
+- [Tab Cài đặt](#tab-cài-đặt)
+- [Sao lưu và khôi phục](#sao-lưu-và-khôi-phục)
+- [Quyền riêng tư và an toàn](#quyền-riêng-tư-và-an-toàn)
+
+## Lần đầu mở ứng dụng
+
+Khi bạn mở FreeLift lần đầu, màn hình chào mừng cho phép chọn ngôn ngữ. Nhấn nút ngôn ngữ để mở bảng chọn ngôn ngữ. Bạn có thể tìm theo tên ngôn ngữ và chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Bạn có thể đổi sau trong **Cài đặt > Ngôn ngữ**.
+
+Chọn **Tìm mức tạ bắt đầu** để nhận gợi ý mức tạ cho các bài tập chính. Phần thiết lập hỏi về:
+
+- kinh nghiệm tập luyện của bạn,
+- mức tạ gần đây bạn có thể nâng 10 lần (không bắt buộc),
+- giới tính (bạn có thể chọn **Không tiết lộ**),
+- cân nặng của bạn, và
+- tuổi của bạn.
+
+Bạn có thể sửa bất kỳ mức tạ gợi ý nào trước khi tiếp tục. Nếu không muốn gợi ý, chọn **Bỏ qua và bắt đầu ngay** để dùng mức tạ mặc định.
+
+Phần thiết lập cũng giải thích khối khởi đầu 12 tuần: ba buổi mỗi tuần, xen kẽ buổi A và B, nghỉ ít nhất một ngày giữa các buổi, mục tiêu 36 buổi. Tạ tăng khi bạn thành công.
+
+FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
+
+## Tab Buổi tập
+
+Tab **Buổi tập** hiển thị chương trình hiện tại, buổi tập tiếp theo với ngày và thứ, cùng các bài tập của buổi đó với số hiệp, số lần và mức tạ mục tiêu.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/01-workout.png" width="300" alt="Tab Buổi tập của FreeLift với một hiệp đã xong và hẹn giờ nghỉ đang chạy"><br>
+  <sub>Tab Buổi tập: ghi một hiệp và hẹn giờ nghỉ bắt đầu.</sub>
+</p>
+
+### Ghi buổi tập
+
+1. Nhấn **Bắt đầu tập**.
+2. Nhấn nút tròn cạnh bài tập để hoàn thành một hiệp. Mỗi hiệp được lưu ngay.
+3. Nếu không làm được một hiệp, nhấn **Đánh dấu thất bại**. Nhấn **Bỏ đánh dấu thất bại** nếu bạn nhấn nhầm.
+4. Khi xong, nhấn **Kết thúc tập**.
+
+Nếu kết thúc khi còn hiệp chưa hoàn thành, FreeLift sẽ hỏi xác nhận. Các hiệp đó được ghi là thất bại.
+
+Sau khi kết thúc, bảng **Hoàn thành buổi tập** cho biết bài tập nào tăng tạ, thất bại hoặc giảm tạ, buổi tập tiếp theo và huy hiệu mới.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/04-summary.png" width="300" alt="Bảng Hoàn thành buổi tập của FreeLift với mức tạ tiếp theo và buổi tập tiếp theo"><br>
+  <sub>Hoàn thành buổi tập: xem mức tạ tiếp theo và buổi tập tiếp theo.</sub>
+</p>
+
+Nếu bắt đầu nhầm, nhấn **Hủy buổi tập**. Các hiệp và tiến độ khởi động của buổi tập đó không được lưu.
+
+### Hẹn giờ nghỉ
+
+Hẹn giờ nghỉ tự động bắt đầu sau mỗi hiệp chính và mỗi hiệp khởi động. Thời gian còn lại hiện ở cuối màn hình buổi tập.
+
+- Nhấn **+15 giây** hoặc **−15 giây** để đổi thời gian nghỉ.
+- Nhấn **Bỏ qua nghỉ** để kết thúc nghỉ sớm.
+- Hiệp thất bại được nghỉ lâu hơn.
+- Điện thoại rung nhẹ khi hết giờ nghỉ.
+
+### Máy tính khởi động và đĩa tạ
+
+Khi **Hiển thị hiệp khởi động** đang bật trong Cài đặt, các dòng khởi động hiện trước hiệp chính của mỗi bài tập. Cả hai máy tính đều dùng được trong buổi tập:
+
+- **Máy tính khởi động** hiển thị các hiệp khởi động gợi ý cho bài tập.
+- **Máy tính đĩa tạ** hiển thị đĩa cần lắp cho mỗi bên. Nếu không lắp đủ mức tạ bằng các đĩa đã chọn, ứng dụng hiển thị **Không lắp đủ: <weight>**.
+
+### Cách mức tạ thay đổi
+
+- Khi bạn hoàn thành mọi hiệp của một bài tập và không đánh dấu thất bại, mức tạ tiếp theo tự động tăng. Chương trình tự tạo có thể đặt mức tăng riêng.
+- Nếu một bài tập thất bại, buổi tập tiếp theo lặp lại mức tạ đó.
+- Nếu một bài tập thất bại ba buổi liên tiếp, mức tạ tiếp theo giảm 10% (giảm tạ).
+- Bài tập trọng lượng cơ thể tăng 1 lần lặp mỗi khi thành công. Bài tập tính giờ tăng 5 giây mỗi khi thành công.
+
+### Khối khởi đầu 12 tuần
+
+Thẻ **Khối khởi đầu 12 tuần** theo dõi 36 buổi tập đầu tiên. Thẻ hiển thị tuần hiện tại, số buổi còn lại và ngày bắt đầu. Bật **Xem mục tiêu nếu mọi hiệp đều thành công** để xem mục tiêu tối đa nếu mọi buổi tập đều thành công. Khi hoàn thành khối, FreeLift hiển thị thông báo hoàn thành.
+
+## Tab Chương trình
+
+Tab **Chương trình** hiển thị chương trình hiện tại và các chương trình có sẵn.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/03-programs.png" width="300" alt="Tab Chương trình của FreeLift liệt kê năm chương trình có sẵn"><br>
+  <sub>Tab Chương trình: năm chương trình có sẵn.</sub>
+</p>
+
+### Chương trình có sẵn
+
+| Chương trình | Buổi tập | Số ngày trong chương trình |
+| --- | --- | --- |
+| **5×5 cơ bản** | 3 buổi mỗi tuần, xen kẽ buổi A và B (mặc định) | 2 |
+| **5×5 cơ bản Plus** | 3 buổi mỗi tuần, xoay vòng buổi A, B và C | 3 |
+| **5×5 tuyến tính cho người mới** | 3 buổi mỗi tuần, xen kẽ A và B với ít nhất một ngày nghỉ | 2 |
+| **Push Pull Legs 3 ngày** | 3 buổi mỗi tuần: đẩy, kéo và chân | 3 |
+| **Thân trên Thân dưới 4 ngày** | 4 buổi mỗi tuần: thân trên sức mạnh, thân dưới sức mạnh, thân trên phì đại và thân dưới phì đại | 4 |
+
+Nhấn **Tìm chương trình** để tìm theo tên chương trình hoặc bài tập. Mở một chương trình và nhấn **Bắt đầu chương trình này** để dùng chương trình đó.
+
+Bạn không thể đổi chương trình sau khi đã ghi một hiệp hoặc đánh dấu thất bại trong buổi tập hiện tại. Hãy kết thúc buổi tập trước.
+
+### Chương trình tự tạo
+
+Nhấn **Tạo chương trình mới** để viết chương trình của bạn dưới dạng văn bản. Bạn cũng có thể mở chương trình có sẵn và nhấn **Sao chép và sửa** để dùng làm mẫu. Nhấn **Xem cú pháp** trong trình soạn thảo để xem định dạng.
+
+Ví dụ:
+
+```text
+name: Chương trình của tôi
+description: Chương trình tập 3 buổi mỗi tuần của tôi
+
+## Buổi A
+Squat / 5x5 / 20kg / +2.5kg / 180s
+Bench Press / 5x5 / 20kg
+Plank / 3x30s / 60s
+
+## Buổi B
+Squat / 5x5 / 20kg
+Overhead Press / 5x5 / 20kg
+Deadlift / 1x5 / 40kg
+Pull-Up / 3x8 / bw / 90s
+```
+
+- Bắt đầu mỗi ngày tập bằng `##`.
+- Viết bài tập theo dạng `Tên bài tập / số hiệp x số lần / mức tạ / mức tăng / nghỉ`. Mức tăng và thời gian nghỉ có thể bỏ trống.
+- Mức tạ viết `20kg` hoặc `45lb`. Dùng `bw` cho bài tập trọng lượng cơ thể.
+- Với bài tập tính giờ, viết mục tiêu bằng giây, ví dụ `3x30s`.
+- Tên bài tập có sẵn là `Squat`, `Bench Press`, `Barbell Row`, `Overhead Press` và `Deadlift`. Tên khác sẽ thành bài tập riêng của bạn.
+- Dòng bắt đầu bằng `#` là chú thích.
+- Để hiển thị văn bản ở cả ba ngôn ngữ, viết `한국어 | English | Tiếng Việt`.
+- Đặt tần suất tập và hiển thị khởi động trong **Cài đặt**.
+
+Nhấn **Lưu** hoặc **Lưu và bắt đầu** khi chương trình đã sẵn sàng. Nếu có dòng sai, FreeLift liệt kê các dòng cần sửa.
+
+Chương trình của bạn nằm trong **Chương trình của tôi**. Bạn có thể sửa hoặc xóa. Xóa chương trình không xóa lịch sử tập.
+
+## Tab Lịch sử
+
+Tab **Lịch sử** tập hợp tiến độ của bạn ở một nơi.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/02-history.png" width="300" alt="Tab Lịch sử của FreeLift với chuỗi liên tiếp, tổng khối lượng, tổng 3 bài chính và báo cáo tuần"><br>
+  <sub>Tab Lịch sử: chuỗi liên tiếp, tổng 3 bài chính, báo cáo tuần và hơn nữa.</sub>
+</p>
+
+- **Tóm tắt tiến bộ:** chuỗi tuần liên tiếp, số buổi tập tuần này, số ngày đồng hành, tổng số buổi tập, tổng khối lượng và số lần đạt mục tiêu trong 4 tuần qua.
+- **Báo cáo tuần:** số buổi và khối lượng tuần này và tuần trước, cùng thay đổi so với tuần trước.
+- **Mức tạ mục tiêu:** nhấn **Quản lý mục tiêu**, chọn bài tập và đặt mức tạ mục tiêu. FreeLift hiển thị tiến độ tới mục tiêu.
+- **Lịch chuyên cần:** hiển thị ngày đã tập, ngày dự kiến, hôm nay và buổi tập đang diễn ra. Dùng mũi tên để đổi tháng. Nhấn một ngày để xem buổi tập của ngày đó.
+- **Tổng 3 bài chính:** tổng của Squat, Bench Press và Deadlift.
+- **Biểu đồ tiến bộ:** chọn bài tập, giá trị (**Mức tạ**, **e1RM** (ước tính mức tạ tối đa 1 lần), **Khối lượng**, **Tổng số lần** hoặc **Tổng thời gian**) và khoảng thời gian (**4 tuần**, **6 tháng**, **1 năm** hoặc **Tất cả**). Khoảng dài được gộp khi cần. Nhấn một điểm để xem giá trị và dùng **Xem lịch sử bài tập này** để xem các buổi tập của bài đó.
+- **Huy hiệu:** nhận huy hiệu cho buổi tập đầu tiên, 10, 25, 50 và 100 buổi tập, chuỗi 4 tuần hoặc 12 tuần, tổng khối lượng 1.000 kg và 10.000 kg, và đạt mức tạ mục tiêu.
+- **Buổi tập gần đây:** các buổi tập mới nhất hiện trước. Cuộn để tải buổi tập cũ hơn, hoặc tìm theo bài tập hay ngày. Nhấn một buổi tập để xem tổng khối lượng, thời gian, số hiệp và kết quả từng bài tập.
+
+## Tab Cài đặt
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/05-settings.png" width="300" alt="Tab Cài đặt của FreeLift với ngôn ngữ, đơn vị tạ, thời gian nghỉ và tùy chọn khởi động"><br>
+  <sub>Tab Cài đặt: ngôn ngữ, đơn vị tạ, thời gian nghỉ và khởi động.</sub>
+</p>
+
+- **Ngôn ngữ:** English, 한국어 hoặc Tiếng Việt. Nhấn dòng ngôn ngữ để mở bảng chọn có tìm kiếm. Chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại.
+- **Đơn vị tạ:** kg hoặc lb. Thay đổi áp dụng cho mức tạ, mức tăng và máy tính.
+- **Thời gian nghỉ mặc định:** chọn thời gian hẹn giờ nghỉ chạy sau mỗi hiệp.
+- **Cài đặt chương trình đang dùng:** bật hoặc tắt **Hiển thị hiệp khởi động** và chọn **Lịch tập**.
+  - Với **Chọn ngày trong tuần**, chọn các ngày bạn tập.
+  - Với **Theo khoảng cách ngày**, chọn **Mỗi ngày**, **Cách ngày (nghỉ 1 ngày)** hoặc số ngày nghỉ giữa các buổi tập.
+  - Ngày tập tiếp theo được cập nhật ngay.
+- **Mức tạ bài tập:** điều chỉnh mức tạ hiện tại cho từng bài tập. Thay đổi áp dụng cho máy tính và mức tăng sau này.
+- **Nhắc tập:** bật **Nhận nhắc tập** và chọn giờ nhắc. FreeLift gửi một thông báo cục bộ vào ngày tập. Ứng dụng bỏ nhắc nếu hôm nay bạn đã tập hoặc đã bắt đầu buổi tập. Trên Android 13 trở lên, hãy cho phép thông báo khi được hỏi.
+- **Sao lưu:** xuất bản sao lưu hoặc nhập lịch sử. Xem bên dưới.
+- **Đặt lại dữ liệu ứng dụng:** xóa toàn bộ lịch sử, hồ sơ, mức tạ và cài đặt rồi bắt đầu lại thiết lập chào mừng. FreeLift hỏi xác nhận nhiều lần và có đếm ngược. Không thể hoàn tác, nên hãy xuất bản sao lưu trước.
+- Phiên bản ứng dụng hiện ở cuối Cài đặt.
+
+## Sao lưu và khôi phục
+
+Mở **Cài đặt > Sao lưu** để quản lý dữ liệu.
+
+- **Xuất JSON** lưu lịch sử và mức tạ dưới dạng tệp JSON. Chọn thư mục hoặc vị trí tệp khi Android hỏi. Sau khi lưu, FreeLift hiển thị **Đã lưu tệp sao lưu.**
+- **Nhập lịch sử** mở bộ chọn tệp. Chọn bản sao lưu FreeLift hoặc tệp lịch sử tập dạng CSV/JSON xuất từ ứng dụng khác. FreeLift tự nhận diện định dạng.
+  - Bản sao lưu FreeLift khôi phục dữ liệu đã lưu và thay thế dữ liệu hiện tại.
+  - Tệp CSV hoặc JSON thêm buổi tập vào lịch sử và bỏ qua các buổi tập đã có.
+
+Ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập không có trong bản sao lưu JSON. Sau khi khôi phục trên điện thoại mới, hãy đặt lại trong Cài đặt.
+
+Nếu không đọc được tệp, FreeLift hiển thị **Không thể đọc tệp lịch sử.**
+
+## Quyền riêng tư và an toàn
+
+- FreeLift chạy hoàn toàn trên điện thoại. Không có tài khoản, máy chủ, đồng bộ đám mây, quảng cáo hay phân tích.
+- Ứng dụng không có quyền internet. Dữ liệu không rời điện thoại trừ khi bạn chọn xuất hoặc nhập tệp.
+- FreeLift dùng rung cho hẹn giờ nghỉ, thông báo cục bộ cho nhắc tập và khôi phục nhắc khi điện thoại khởi động lại.
+- FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
+
+Xem [Chi tiết quyền riêng tư](https://github.com/studio-eaglestone/free-lift/blob/main/docs/privacy.md) trong kho lưu trữ chính.
+
+---
+
+[Quay lại Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi)
