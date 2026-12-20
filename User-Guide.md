@@ -13,6 +13,7 @@ This guide covers the four tabs in FreeLift, from first launch to backups.
 - [Settings tab](#settings-tab)
 - [Backup and restore](#backup-and-restore)
 - [Privacy and safety](#privacy-and-safety)
+- [Credits and sources](#credits-and-sources)
 
 ## First launch
 
@@ -77,7 +78,7 @@ The rest timer starts automatically after each working set and each warm-up set.
 
 When **Show warm-up sets** is on in Settings, warm-up rows appear before the working sets for each exercise. Both calculators are available during a workout:
 
-- **Warmup calculator** shows suggested warm-up sets for the exercise.
+- **Warmup calculator** shows suggested warm-up sets for the exercise. The suggestion is a simplified mix of ExRx.net's 50%/75% warm-up and the rep-taper ramps from Starting Strength and StrongLifts; it is not an official standard.
 - **Plate calculator** shows the plates to load on each side. If the weight cannot be loaded with the selected plates, it shows **Cannot load: <weight>**.
 
 ### How weights change
@@ -177,6 +178,21 @@ Use **When a set fails** in the detail settings to choose the failure rule:
 
 You can also change **Increase each workout** (1–10 steps of 2.5 kg or 5 lb) and change each weighted exercise's increment on the current program page. Per-exercise increments and recovery settings are saved in your data and JSON backups.
 
+### Basis and sources
+
+FreeLift's training styles are practical progression rules, not an official standard. The default beginner 5×5 rule follows the common reactive deload idea from StrongLifts 5×5: repeat a failed weight and lower that lift by 10% after three failed sessions in a row. The optional planned recovery week follows general deload guidance: shorter blocks of 4–8 training weeks, about a week of recovery, lighter load, and fewer sets. Research does not show that 8 training weeks + 1 recovery week is the best schedule for everyone, so use the custom lengths to fit your own training.
+
+Sources for the training rules:
+
+- StrongLifts Support, progression and reactive deload — https://support.stronglifts.com/article/71-progression
+- Starting Strength, discussion of repeated attempts and resets — https://startingstrength.com/resources/forum/general-q-and-a/92760-advanced-novice-transition-failure-10-deload-happens.html
+- NSCA, "A Practical Guide to Deloading" — https://www.nsca.com/globalassets/certification/rscc/2026-renewal/scj--practical-guide-to-deloading.pdf
+- Sports Medicine – Open, Delphi consensus on deloading — https://link.springer.com/article/10.1186/s40798-023-00633-0
+- Sports Medicine – Open, athlete deload survey — https://link.springer.com/article/10.1186/s40798-024-00691-y
+- "The Science and Practice of Periodization" — https://instituteofmotion.com/wp-content/uploads/2021/01/The_Science_and_Practice_of_Periodization.pdf
+
+The full research notes and all sources are in [docs/periodization.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/periodization.md).
+
 ## History tab
 
 The **History** tab collects your progress in one place.
@@ -235,6 +251,14 @@ If a file cannot be read, FreeLift shows **Could not read the history file.**
 - No network is used unless you ask to search for or download a language pack. FreeLift connects only to GitHub and sends no workout or profile data. Your data does not leave your phone unless you choose to export a file or ask for a language pack.
 - FreeLift uses vibration and short sounds for the rest timer and a celebration effect on workout completion, uses local notifications for workout reminders, restores reminders after the phone restarts, and uses the internet and network state permissions only for language pack searches and downloads you confirm.
 - FreeLift is not a medical device. Talk to a doctor before you start a program if you have pain or a health condition.
+
+## Credits and sources
+
+- **Training rules:** the basis and source list is under [Training style, failure rules, and recovery weeks](#training-style-failure-rules-and-recovery-weeks). The full research notes are in [docs/periodization.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/periodization.md).
+- **Warm-up guidance:** a simplified mix of ExRx.net's 50%/75% warm-up and the rep-taper ramps from Starting Strength and StrongLifts. It is not an official standard.
+- **Rest timer bell:** CC0 boxing-bell sound effect.
+- **Workout cheer:** "Cheers" by Nocturnal_Vanguard (AuraVoice) on OpenGameArt — https://opengameart.org/content/cheers-0 — CC0 1.0.
+- **Libraries and license notices:** see [THIRD_PARTY_NOTICES.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/THIRD_PARTY_NOTICES.md).
 
 See the [Privacy details](https://github.com/studio-eaglestone/free-lift/blob/main/docs/privacy.md) in the main repository.
 

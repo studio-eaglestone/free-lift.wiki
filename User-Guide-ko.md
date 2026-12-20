@@ -13,6 +13,7 @@
 - [설정 탭](#설정-탭)
 - [백업과 복원](#백업과-복원)
 - [개인정보와 안전](#개인정보와-안전)
+- [출처와 크레딧](#출처와-크레딧)
 
 ## 첫 실행
 
@@ -77,7 +78,7 @@ FreeLift는 의료기기가 아닙니다. 통증이나 질환이 있으면 운�
 
 설정에서 **웜업 세트 보기**가 켜져 있으면 각 운동의 본 세트 앞에 웜업 줄이 나옵니다. 두 계산기는 운동 중에 쓸 수 있습니다.
 
-- **워밍업 계산기**는 운동의 추천 웜업 세트를 보여 줍니다.
+- **워밍업 계산기**는 운동의 추천 웜업 세트를 보여 줍니다. 추천은 ExRx.net의 50%·75% 웜업과 Starting Strength·StrongLifts의 반복을 줄이는 램프업을 단순화한 것이며 공식 표준은 아닙니다.
 - **플레이트 계산기**는 한쪽에 끼울 플레이트를 보여 줍니다. 고른 플레이트로 무게를 맞출 수 없으면 **남는 무게: <weight>**를 보여 줍니다.
 
 ### 무게가 바뀌는 방식
@@ -177,6 +178,21 @@ Pull-Up / 3x8 / bw / 90s
 
 **운동마다 증량**(2.5 kg 또는 5 lb 단위로 1~10단계)과 현재 프로그램 화면의 무게 운동별 증량도 바꿀 수 있습니다. 운동별 증량과 회복 설정은 데이터와 JSON 백업에 저장됩니다.
 
+### 근거와 출처
+
+FreeLift의 훈련 스타일은 공식 표준이 아니라 실용적인 진행 규칙입니다. 기본 초보 5×5 규칙은 StrongLifts 5×5의 일반적인 실패 시 디로드 방식을 따릅니다. 실패한 무게를 반복하고 세 번 연속 실패하면 해당 운동을 10% 내립니다. 선택 사항인 계획된 회복 주는 일반적인 디로드 지침을 따릅니다. 훈련 4~8주로 짧게 구성하고, 약 1주를 회복하며, 무게와 세트 수를 줄입니다. 연구가 8주 훈련 + 1주 회복이 모두에게 최적의 일정이라고 보여 주지는 않으므로, 사용자 지정 기간으로 자신의 훈련에 맞추세요.
+
+훈련 규칙 출처:
+
+- StrongLifts Support, 진행과 실패 시 디로드 — https://support.stronglifts.com/article/71-progression
+- Starting Strength, 반복 시도와 리셋 논의 — https://startingstrength.com/resources/forum/general-q-and-a/92760-advanced-novice-transition-failure-10-deload-happens.html
+- NSCA, "A Practical Guide to Deloading" — https://www.nsca.com/globalassets/certification/rscc/2026-renewal/scj--practical-guide-to-deloading.pdf
+- Sports Medicine – Open, 디로드에 관한 Delphi 합의 — https://link.springer.com/article/10.1186/s40798-023-00633-0
+- Sports Medicine – Open, 선수 디로드 설문 — https://link.springer.com/article/10.1186/s40798-024-00691-y
+- "The Science and Practice of Periodization" — https://instituteofmotion.com/wp-content/uploads/2021/01/The_Science_and_Practice_of_Periodization.pdf
+
+전체 조사 기록과 모든 출처는 [docs/periodization.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/periodization.md)에 있습니다.
+
 ## 기록 탭
 
 **기록** 탭은 성장 기록을 한곳에 모아 보여 줍니다.
@@ -235,6 +251,14 @@ Pull-Up / 3x8 / bw / 90s
 - 언어 팩을 검색하거나 내려받도록 요청할 때만 네트워크를 씁니다. FreeLift는 GitHub에만 연결하며 운동 기록이나 프로필 데이터는 보내지 않습니다. 사용자가 파일을 내보내거나 언어 팩을 요청하지 않으면 데이터는 휴대폰을 떠나지 않습니다.
 - FreeLift는 휴식 타이머에 진동과 짧은 소리를, 운동 완료에 축하 효과를 쓰며, 운동 알림에 로컬 알림을 씁니다. 휴대폰이 다시 시작되면 알림을 복원합니다. 인터넷과 네트워크 상태 권한은 사용자가 확인한 언어 팩 검색과 다운로드에만 씁니다.
 - FreeLift는 의료기기가 아닙니다. 통증이나 질환이 있으면 운동 전에 의사와 상담하세요.
+
+## 출처와 크레딧
+
+- **훈련 규칙:** 근거와 출처 목록은 [훈련 스타일, 실패 규칙, 회복 주](#훈련-스타일-실패-규칙-회복-주)에 있습니다. 전체 조사 기록은 [docs/periodization.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/periodization.md)에 있습니다.
+- **웜업 안내:** ExRx.net의 50%·75% 웜업과 Starting Strength·StrongLifts의 반복을 줄이는 램프업을 단순화한 것입니다. 공식 표준은 아닙니다.
+- **휴식 타이머 벨:** CC0 복싱 벨 효과음.
+- **운동 완료 환호:** OpenGameArt의 Nocturnal_Vanguard (AuraVoice)가 만든 "Cheers" — https://opengameart.org/content/cheers-0 — CC0 1.0.
+- **라이브러리와 라이선스 고지:** [THIRD_PARTY_NOTICES.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/THIRD_PARTY_NOTICES.md)를 보세요.
 
 기본 저장소의 [개인정보 안내](https://github.com/studio-eaglestone/free-lift/blob/main/docs/privacy.md)도 보세요.
 

@@ -13,6 +13,7 @@ Hướng dẫn này mô tả bốn tab của FreeLift, từ lần đầu mở �
 - [Tab Cài đặt](#tab-cài-đặt)
 - [Sao lưu và khôi phục](#sao-lưu-và-khôi-phục)
 - [Quyền riêng tư và an toàn](#quyền-riêng-tư-và-an-toàn)
+- [Nguồn và ghi công](#nguồn-và-ghi-công)
 
 ## Lần đầu mở ứng dụng
 
@@ -77,7 +78,7 @@ Hẹn giờ nghỉ tự động bắt đầu sau mỗi hiệp chính và mỗi h
 
 Khi **Hiển thị hiệp khởi động** đang bật trong Cài đặt, các dòng khởi động hiện trước hiệp chính của mỗi bài tập. Cả hai máy tính đều dùng được trong buổi tập:
 
-- **Máy tính khởi động** hiển thị các hiệp khởi động gợi ý cho bài tập.
+- **Máy tính khởi động** hiển thị các hiệp khởi động gợi ý cho bài tập. Gợi ý là kết hợp đơn giản giữa khởi động 50%/75% của ExRx.net và kiểu giảm dần số lần của Starting Strength và StrongLifts; không phải chuẩn chính thức.
 - **Máy tính đĩa tạ** hiển thị đĩa cần lắp cho mỗi bên. Nếu không lắp đủ mức tạ bằng các đĩa đã chọn, ứng dụng hiển thị **Không lắp đủ: <weight>**.
 
 ### Cách mức tạ thay đổi
@@ -177,6 +178,21 @@ Dùng **Khi một hiệp thất bại** trong cài đặt chi tiết để chọ
 
 Bạn cũng có thể đổi **Mức tăng mỗi buổi** (1–10 bước 2,5 kg hoặc 5 lb) và đổi mức tăng từng bài tập có tạ ở trang chương trình hiện tại. Mức tăng từng bài tập và cài đặt hồi phục được lưu trong dữ liệu và bản sao lưu JSON.
 
+### Cơ sở và nguồn tham khảo
+
+Các kiểu luyện tập của FreeLift là quy tắc tiến bộ thực tế, không phải chuẩn chính thức. Quy tắc 5×5 cho người mới mặc định theo cách giảm tạ khi thất bại phổ biến của StrongLifts 5×5: lặp lại mức tạ đã thất bại và giảm 10% bài tập đó sau ba buổi thất bại liên tiếp. Tuần hồi phục theo kế hoạch (tùy chọn) theo hướng dẫn giảm tạ chung: khối ngắn 4–8 tuần luyện tập, khoảng một tuần hồi phục, mức tạ nhẹ hơn và ít hiệp hơn. Nghiên cứu không cho thấy 8 tuần luyện tập + 1 tuần hồi phục là lịch tốt nhất cho mọi người, nên hãy dùng độ dài tùy chỉnh cho phù hợp với việc tập của bạn.
+
+Nguồn cho các quy tắc luyện tập:
+
+- StrongLifts Support, tiến bộ và giảm tạ khi thất bại — https://support.stronglifts.com/article/71-progression
+- Starting Strength, thảo luận về thử lại và đặt lại mức tạ — https://startingstrength.com/resources/forum/general-q-and-a/92760-advanced-novice-transition-failure-10-deload-happens.html
+- NSCA, "A Practical Guide to Deloading" — https://www.nsca.com/globalassets/certification/rscc/2026-renewal/scj--practical-guide-to-deloading.pdf
+- Sports Medicine – Open, đồng thuận Delphi về giảm tạ — https://link.springer.com/article/10.1186/s40798-023-00633-0
+- Sports Medicine – Open, khảo sát vận động viên về giảm tạ — https://link.springer.com/article/10.1186/s40798-024-00691-y
+- "The Science and Practice of Periodization" — https://instituteofmotion.com/wp-content/uploads/2021/01/The_Science_and_Practice_of_Periodization.pdf
+
+Ghi chú nghiên cứu đầy đủ và mọi nguồn nằm trong [docs/periodization.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/periodization.md).
+
 ## Tab Lịch sử
 
 Tab **Lịch sử** tập hợp tiến độ của bạn ở một nơi.
@@ -235,6 +251,14 @@ Nếu không đọc được tệp, FreeLift hiển thị **Không thể đọc 
 - Không dùng mạng trừ khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ. FreeLift chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ. Dữ liệu không rời điện thoại trừ khi bạn chọn xuất tệp hoặc yêu cầu gói ngôn ngữ.
 - FreeLift dùng rung và âm thanh ngắn cho hẹn giờ nghỉ, hiệu ứng chúc mừng khi xong buổi tập, thông báo cục bộ cho nhắc tập, khôi phục nhắc khi điện thoại khởi động lại, và chỉ dùng quyền internet và trạng thái mạng cho việc tìm và tải gói ngôn ngữ mà bạn xác nhận.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
+
+## Nguồn và ghi công
+
+- **Quy tắc luyện tập:** cơ sở và danh sách nguồn nằm trong [Kiểu luyện tập, quy tắc thất bại và tuần hồi phục](#kiểu-luyện-tập-quy-tắc-thất-bại-và-tuần-hồi-phục). Ghi chú nghiên cứu đầy đủ ở [docs/periodization.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/periodization.md).
+- **Hướng dẫn khởi động:** kết hợp đơn giản giữa khởi động 50%/75% của ExRx.net và kiểu giảm dần số lần của Starting Strength và StrongLifts. Không phải chuẩn chính thức.
+- **Chuông hẹn giờ nghỉ:** hiệu ứng âm thanh chuông võ CC0.
+- **Tiếng cổ vũ khi xong buổi:** "Cheers" của Nocturnal_Vanguard (AuraVoice) trên OpenGameArt — https://opengameart.org/content/cheers-0 — CC0 1.0.
+- **Thư viện và thông báo giấy phép:** xem [THIRD_PARTY_NOTICES.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/THIRD_PARTY_NOTICES.md).
 
 Xem [Chi tiết quyền riêng tư](https://github.com/studio-eaglestone/free-lift/blob/main/docs/privacy.md) trong kho lưu trữ chính.
 
