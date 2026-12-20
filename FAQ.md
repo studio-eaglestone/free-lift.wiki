@@ -12,7 +12,7 @@ Not for workouts. FreeLift works offline and has no background network traffic. 
 
 ## Where is my data stored?
 
-Your records, profile, weights, programs, and settings are stored on your phone in FreeLift's private app storage. Downloaded language packs are cached in app-private storage too. Nothing is sent to a server. If you uninstall FreeLift or reset app data, export a backup first.
+Your records, profile, weights, programs, and settings are stored on your phone in FreeLift's private app storage. Downloaded language packs are cached in app-private storage too. Nothing is sent to a server. If you uninstall FreeLift or reset app data, export a backup first. **Reset app data** also deletes the selected language, downloaded language packs and templates, and the cached online language list.
 
 ## How do I move my data to a new phone?
 
@@ -20,7 +20,7 @@ Your records, profile, weights, programs, and settings are stored on your phone 
 2. Save the backup file somewhere you can open on the new phone.
 3. On the new phone, install FreeLift, open **Settings > Backup**, tap **Import history**, and pick the backup file.
 
-A FreeLift backup replaces your current saved data with the backup. Workout history, custom programs, and settings such as language, weight unit, default rest time, warm-up display, and workout reminders are restored when they are in the backup. Downloaded language packs are not in the backup; if the saved pack is not installed, the app follows the system language. Backups from older versions do not contain settings, so importing one keeps the current settings.
+A FreeLift backup replaces your current saved data with the backup. Workout history, custom programs, and settings such as language, weight unit, default rest time, warm-up display, workout feedback switches, recovery cycle and failure rules, per-workout increase, per-exercise increments, and workout reminders are restored when they are in the backup. Downloaded language packs are not in the backup; if the saved pack is not installed, the app follows the system language. Backups from older versions do not contain settings, so importing one keeps the current settings.
 
 ## Can I sync FreeLift between phones?
 
@@ -32,7 +32,7 @@ Yes. **Settings > Backup > Import history** accepts workout history in CSV or JS
 
 ## Why did my weight not go up?
 
-The next weight goes up when you complete all sets of an exercise and do not mark it as failed. If a set fails, the next workout repeats the same weight. If an exercise fails three workouts in a row, FreeLift lowers the next weight by 10% (a deload). Bodyweight exercises add 1 rep after a success, and timed exercises add 5 seconds.
+The next weight goes up when you complete all sets of an exercise and do not mark it as failed. If a set fails, the default rule repeats the same weight, and three failures in a row lower that exercise's next weight by 10% (a deload). In **Programs > Training style**, you can change the failure rule to repeat the same weight with no automatic deload, or to increase even after a failure, and you can change the per-workout increase. During a planned recovery week, weights stay at 90% with fewer sets and progress is paused. Bodyweight exercises add 1 rep after a success, and timed exercises add 5 seconds.
 
 ## Why can't I switch programs?
 

@@ -27,16 +27,17 @@ There is no account. There are no ads. No network is used unless you ask to sear
 
 | Tab | What it is for |
 | --- | --- |
-| **Workout** | Start your next workout, log sets, use the rest timer and calculators, and see your next target weights. |
-| **Programs** | Choose one of five built-in programs or create your own. |
-| **History** | See your streak, total volume, Big 3 total, weekly report, goals, calendar, graphs, badges, and past workouts. |
-| **Settings** | Change the language, weight unit, rest time, warm-up display, workout schedule, reminders, current weights, and backups. |
+| **Workout** | Start your next workout, log sets, use the rest timer and calculators, follow your recovery cycle, and see your next target weights. |
+| **Programs** | Choose one of five built-in programs, pick a training style preset, set failure and recovery rules, or create your own program. |
+| **History** | See your streak, total volume, Big 3 total and best Big 3 record, weekly report, goals, calendar, graphs, badges, and past workouts, and edit or delete a workout. |
+| **Settings** | Change the language, weight unit, rest time, workout feedback sounds and celebration, warm-up display, workout schedule, reminders, current weights, and backups. |
 
 ## Good to know
 
 - FreeLift works offline. It uses the network only when you ask to search for or download a language pack in the language picker; it connects only to GitHub and sends no workout or profile data.
 - English and Korean are built in. Other languages, including Vietnamese, are downloaded with their localized built-in program templates from GitHub in the language picker after you confirm. You can follow the phone language or choose a language in **Settings > Language**. Changing the language updates built-in programs automatically, while custom programs stay as you wrote them. Unsupported phone languages use English.
-- You can export a JSON backup at any time from **Settings > Backup**.
+- You can export a JSON backup at any time from **Settings > Backup**. Backups include your settings as well as your history and custom programs.
+- The rest timer plays a boxing-bell sound, and finishing a workout shows a short confetti celebration with a cheer sound. You can turn both off in **Settings > Workout feedback**.
 - FreeLift is not a medical device. Talk to a doctor before you start a program if you have pain or a health condition.
 
 **Project and source code:** [github.com/studio-eaglestone/free-lift](https://github.com/studio-eaglestone/free-lift)

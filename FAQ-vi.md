@@ -12,7 +12,7 @@ Không cần cho buổi tập. FreeLift hoạt động ngoại tuyến và khôn
 
 ## Dữ liệu của tôi được lưu ở đâu?
 
-Lịch sử, hồ sơ, mức tạ, chương trình và cài đặt được lưu trong vùng lưu trữ riêng của ứng dụng FreeLift trên điện thoại. Gói ngôn ngữ đã tải cũng được lưu tạm trong vùng lưu trữ riêng của ứng dụng. Không có dữ liệu nào được gửi lên máy chủ. Nếu bạn gỡ FreeLift hoặc đặt lại dữ liệu ứng dụng, hãy xuất bản sao lưu trước.
+Lịch sử, hồ sơ, mức tạ, chương trình và cài đặt được lưu trong vùng lưu trữ riêng của ứng dụng FreeLift trên điện thoại. Gói ngôn ngữ đã tải cũng được lưu tạm trong vùng lưu trữ riêng của ứng dụng. Không có dữ liệu nào được gửi lên máy chủ. Nếu bạn gỡ FreeLift hoặc đặt lại dữ liệu ứng dụng, hãy xuất bản sao lưu trước. **Đặt lại dữ liệu ứng dụng** cũng xóa ngôn ngữ đã chọn, gói ngôn ngữ và mẫu chương trình đã tải, và danh sách ngôn ngữ trực tuyến đã lưu đệm.
 
 ## Làm sao chuyển dữ liệu sang điện thoại mới?
 
@@ -20,7 +20,7 @@ Lịch sử, hồ sơ, mức tạ, chương trình và cài đặt được lưu
 2. Lưu tệp sao lưu vào nơi bạn có thể mở trên điện thoại mới.
 3. Trên điện thoại mới, cài FreeLift, mở **Cài đặt > Sao lưu**, nhấn **Nhập lịch sử** và chọn tệp sao lưu.
 
-Bản sao lưu FreeLift thay thế dữ liệu hiện tại bằng nội dung sao lưu. Lịch sử tập, chương trình tự tạo và các cài đặt như ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập được khôi phục nếu có trong bản sao lưu. Gói ngôn ngữ đã tải không có trong bản sao lưu; nếu gói đã lưu chưa được cài, ứng dụng sẽ theo ngôn ngữ hệ thống. Bản sao lưu từ phiên bản cũ không có cài đặt, nên khi nhập sẽ giữ cài đặt hiện tại.
+Bản sao lưu FreeLift thay thế dữ liệu hiện tại bằng nội dung sao lưu. Lịch sử tập, chương trình tự tạo và các cài đặt như ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động, công tắc phản hồi buổi tập, quy tắc chu kỳ hồi phục và thất bại, mức tăng mỗi buổi, mức tăng từng bài tập và nhắc tập được khôi phục nếu có trong bản sao lưu. Gói ngôn ngữ đã tải không có trong bản sao lưu; nếu gói đã lưu chưa được cài, ứng dụng sẽ theo ngôn ngữ hệ thống. Bản sao lưu từ phiên bản cũ không có cài đặt, nên khi nhập sẽ giữ cài đặt hiện tại.
 
 ## Tôi có thể đồng bộ FreeLift giữa các điện thoại không?
 
@@ -32,7 +32,7 @@ Có. **Cài đặt > Sao lưu > Nhập lịch sử** nhận lịch sử tập d�
 
 ## Vì sao mức tạ của tôi không tăng?
 
-Mức tạ tiếp theo tăng khi bạn hoàn thành mọi hiệp của một bài tập và không đánh dấu thất bại. Nếu một hiệp thất bại, buổi tập tiếp theo lặp lại mức tạ đó. Nếu một bài tập thất bại ba buổi liên tiếp, FreeLift giảm 10% mức tạ tiếp theo (giảm tạ). Bài tập trọng lượng cơ thể tăng 1 lần lặp mỗi khi thành công, bài tập tính giờ tăng 5 giây.
+Mức tạ tiếp theo tăng khi bạn hoàn thành mọi hiệp của một bài tập và không đánh dấu thất bại. Nếu một hiệp thất bại, quy tắc mặc định lặp lại mức tạ đó, và ba lần thất bại liên tiếp giảm 10% mức tạ tiếp theo của bài tập đó (giảm tạ). Trong **Chương trình > Kiểu luyện tập**, bạn có thể đổi quy tắc thất bại thành lặp lại cùng mức tạ không tự giảm tạ, hoặc vẫn tăng sau khi thất bại, và đổi mức tăng mỗi buổi. Trong tuần hồi phục theo kế hoạch, mức tạ giữ ở 90% với ít hiệp hơn và tiến độ tạm dừng. Bài tập trọng lượng cơ thể tăng 1 lần lặp mỗi khi thành công, bài tập tính giờ tăng 5 giây.
 
 ## Vì sao tôi không đổi được chương trình?
 

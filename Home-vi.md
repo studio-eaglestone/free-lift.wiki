@@ -27,16 +27,17 @@ Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi 
 
 | Tab | Công dụng |
 | --- | --- |
-| **Buổi tập** | Bắt đầu buổi tập tiếp theo, ghi hiệp, dùng hẹn giờ nghỉ và máy tính, xem mức tạ mục tiêu tiếp theo. |
-| **Chương trình** | Chọn một trong năm chương trình có sẵn hoặc tự tạo chương trình của bạn. |
-| **Lịch sử** | Xem chuỗi liên tiếp, tổng khối lượng, tổng 3 bài chính, báo cáo tuần, mục tiêu, lịch, biểu đồ, huy hiệu và các buổi tập cũ. |
-| **Cài đặt** | Đổi ngôn ngữ, đơn vị tạ, thời gian nghỉ, hiển thị khởi động, lịch tập, nhắc tập, mức tạ hiện tại và sao lưu. |
+| **Buổi tập** | Bắt đầu buổi tập tiếp theo, ghi hiệp, dùng hẹn giờ nghỉ và máy tính, theo chu kỳ hồi phục, xem mức tạ mục tiêu tiếp theo. |
+| **Chương trình** | Chọn một trong năm chương trình có sẵn, chọn mẫu kiểu luyện tập và quy tắc thất bại, hồi phục, hoặc tự tạo chương trình của bạn. |
+| **Lịch sử** | Xem chuỗi liên tiếp, tổng khối lượng, tổng 3 bài chính và tổng 3 bài tốt nhất, báo cáo tuần, mục tiêu, lịch, biểu đồ, huy hiệu, các buổi tập cũ, và sửa hoặc xóa buổi tập. |
+| **Cài đặt** | Đổi ngôn ngữ, đơn vị tạ, thời gian nghỉ, âm thanh và hiệu ứng chúc mừng, hiển thị khởi động, lịch tập, nhắc tập, mức tạ hiện tại và sao lưu. |
 
 ## Nên biết
 
 - FreeLift hoạt động ngoại tuyến. Ứng dụng chỉ dùng mạng khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ trong bảng chọn ngôn ngữ; ứng dụng chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ.
 - Ứng dụng có sẵn tiếng Anh và tiếng Hàn. Các ngôn ngữ khác, kể cả tiếng Việt, được tải cùng mẫu chương trình có sẵn đã bản địa hóa từ GitHub trong bảng chọn ngôn ngữ sau khi bạn xác nhận. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Khi đổi ngôn ngữ, chương trình có sẵn tự chuyển theo; chương trình tự tạo giữ nguyên. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
-- Bạn có thể xuất bản sao lưu JSON bất cứ lúc nào trong **Cài đặt > Sao lưu**.
+- Bạn có thể xuất bản sao lưu JSON bất cứ lúc nào trong **Cài đặt > Sao lưu**. Bản sao lưu có cả cài đặt cùng lịch sử và chương trình tự tạo.
+- Hẹn giờ nghỉ phát tiếng chuông võ, và khi xong buổi tập ứng dụng hiện pháo giấy chúc mừng ngắn kèm âm thanh cổ vũ. Bạn có thể tắt cả hai trong **Cài đặt > Phản hồi buổi tập**.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
 
 **Dự án và mã nguồn:** [github.com/studio-eaglestone/free-lift](https://github.com/studio-eaglestone/free-lift)
