@@ -53,7 +53,7 @@ Hãy kiểm tra các điểm sau:
 
 ## FreeLift hỗ trợ ngôn ngữ và đơn vị nào?
 
-FreeLift có sẵn tiếng Hàn, tiếng Anh và tiếng Việt. Mở bảng chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ** để tìm cục bộ, hoặc xác nhận **Tìm thêm ngôn ngữ** để lấy danh sách từ GitHub và tải gói ngôn ngữ. Gói đã tải hoạt động ngoại tuyến và có thể xóa trong bảng chọn. Bạn cũng có thể chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Nếu ngôn ngữ điện thoại không được hỗ trợ, FreeLift dùng tiếng Anh. Mức tạ hiển thị theo kg hoặc lb trong **Cài đặt > Đơn vị tạ**.
+FreeLift có sẵn tiếng Anh và tiếng Hàn. Các ngôn ngữ khác, kể cả tiếng Việt, được tải từ GitHub cùng mẫu chương trình có sẵn đã bản địa hóa qua bảng chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Mở bảng chọn để tìm cục bộ, hoặc xác nhận **Tìm thêm ngôn ngữ** để lấy danh sách từ GitHub và tải gói ngôn ngữ. Chương trình có sẵn tự chuyển theo ngôn ngữ; chương trình tự tạo giữ nguyên. Gói đã tải hoạt động ngoại tuyến và có thể xóa trong bảng chọn; xóa gói đang dùng sẽ trở về Theo ngôn ngữ hệ thống. Bạn cũng có thể chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Nếu ngôn ngữ điện thoại không được hỗ trợ, FreeLift dùng tiếng Anh. Mức tạ hiển thị theo kg hoặc lb trong **Cài đặt > Đơn vị tạ**.
 
 ## Làm sao cập nhật FreeLift?
 

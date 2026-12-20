@@ -34,7 +34,7 @@ Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi 
 ## Nên biết
 
 - FreeLift hoạt động ngoại tuyến. Ứng dụng chỉ dùng mạng khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ trong bảng chọn ngôn ngữ; ứng dụng chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ.
-- Ứng dụng có sẵn tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Bảng chọn ngôn ngữ cũng có thể tìm và tải thêm ngôn ngữ từ GitHub sau khi bạn xác nhận. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
+- Ứng dụng có sẵn tiếng Anh và tiếng Hàn. Các ngôn ngữ khác, kể cả tiếng Việt, được tải cùng mẫu chương trình có sẵn đã bản địa hóa từ GitHub trong bảng chọn ngôn ngữ sau khi bạn xác nhận. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Khi đổi ngôn ngữ, chương trình có sẵn tự chuyển theo; chương trình tự tạo giữ nguyên. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
 - Bạn có thể xuất bản sao lưu JSON bất cứ lúc nào trong **Cài đặt > Sao lưu**.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
 

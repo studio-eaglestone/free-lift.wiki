@@ -53,7 +53,7 @@ Check these points:
 
 ## Which languages and units does FreeLift support?
 
-FreeLift comes with English, Korean, and Vietnamese. Open the language picker in **Settings > Language** to search locally, or confirm **Search for more languages** to fetch the GitHub list and download a language pack. Downloaded packs work offline and can be removed in the picker. You can also choose **Follow system language** to use your phone language. If your phone language has no language pack, FreeLift uses English. Weights can be shown in kg or lb in **Settings > Weight unit**.
+FreeLift comes with English and Korean. Other languages, including Vietnamese, are downloaded from GitHub with their localized built-in program templates through the language picker in **Settings > Language**. Open the picker to search locally, or confirm **Search for more languages** to fetch the GitHub list and download a language pack. Built-in programs switch automatically with the language; custom programs stay unchanged. Downloaded packs work offline and can be removed in the picker; removing the active pack returns to Follow system language. You can also choose **Follow system language** to use your phone language. If your phone language has no language pack, FreeLift uses English. Weights can be shown in kg or lb in **Settings > Weight unit**.
 
 ## How do I update FreeLift?
 

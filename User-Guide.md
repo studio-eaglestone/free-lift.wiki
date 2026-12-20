@@ -16,7 +16,7 @@ This guide covers the four tabs in FreeLift, from first launch to backups.
 
 ## First launch
 
-When you open FreeLift for the first time, the welcome screen lets you choose your language. Tap the language button to open the language picker. You can search locally by language name and choose **Follow system language** to use your phone language. Use **Search for more languages** to fetch the GitHub list and download a pack after you confirm. You can change it later in **Settings > Language**.
+When you open FreeLift for the first time, the welcome screen lets you choose your language. Tap the language button to open the language picker. You can search locally by language name and choose **Follow system language** to use your phone language. Use **Search for more languages** to fetch the GitHub list and download a pack after you confirm. A pack includes the app text and all built-in program templates, so choosing it switches built-in programs to that language automatically. Custom programs stay unchanged. You can change the language later in **Settings > Language**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/06-language-en.png" width="300" alt="FreeLift language picker with search, Follow system language, and the language list"><br>
@@ -116,7 +116,7 @@ You cannot switch programs after you record a set or a failed exercise in the cu
 
 ### Custom programs
 
-Tap **Create a program** to write your own program as text. You can also open a built-in program and tap **Copy and edit** to use it as a template. Tap **Syntax help** in the editor for the format.
+Tap **Create a program** to write your own program as text. You can also open a built-in program and tap **Copy and edit** to use it as a template; the editor opens with a clean template and comments in your current language, with no mixed languages. Tap **Syntax help** in the editor for the format. Custom programs are never changed when you switch languages or update a language pack.
 
 Example:
 
@@ -140,9 +140,9 @@ Pull-Up / 3x8 / bw / 90s
 - Write an exercise as `Exercise name / sets x reps / weight / increment / rest`. The increment and rest are optional.
 - Weight can be written as `20kg` or `45lb`. Use `bw` for bodyweight exercises.
 - For timed exercises, write the target in seconds, such as `3x30s`.
-- Built-in exercise IDs are `squat`, `bench`, `row`, `ohp`, and `deadlift`. You can also write a built-in exercise by its name or alias in any bundled language. Any other name becomes your own custom exercise.
+- Built-in exercise IDs are `squat`, `bench`, `row`, `ohp`, and `deadlift`. You can also write a built-in exercise by its name or alias in any installed language pack. Any other name becomes your own custom exercise.
 - Lines that start with `#` are comments.
-- To show text in more languages, put a locale tag before each part, such as `[en] Base 5×5 | [vi] 5×5 cơ bản`. Text without tags still reads in the older `Korean | English | Vietnamese` order.
+- Built-in templates use one language per pack, so they do not need language tags. To show text in more languages in a custom program, put a locale tag before each part, such as `[en] Base 5×5 | [vi] 5×5 cơ bản`. Text without tags still reads in the older `Korean | English | Vietnamese` order.
 - Set workout frequency and warm-up display in **Settings**.
 
 Tap **Save** or **Save and start** when the program is ready. If a line has a mistake, FreeLift lists the lines to fix.
@@ -174,7 +174,7 @@ The **History** tab collects your progress in one place.
   <sub>Settings tab: language, weight unit, rest time, and warm-up.</sub>
 </p>
 
-- **Language:** English, 한국어, or Tiếng Việt built in. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language, or choose **Search for more languages** to get the GitHub list and download, update, or remove language packs. Downloaded packs are stored on your phone and work offline. If the phone language has no language pack, the app uses English.
+- **Language:** English and 한국어 are built in; other languages, including Tiếng Việt, are downloaded from GitHub with their localized built-in program templates. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language, or choose **Search for more languages** to get the GitHub list and download, update, or remove language packs. Built-in programs switch automatically with the language; custom programs stay unchanged. Updates appear when the app text or any template changes. Downloaded packs are stored on your phone and work offline. Removing the active pack returns to Follow system language. If the phone language has no language pack, the app uses English.
 - **Weight unit:** kg or lb. This changes weights, weight increases, and the calculators.
 - **Default rest time:** choose how long the rest timer runs after a set.
 - **Loaded program settings:** turn **Show warm-up sets** on or off, and choose your **Workout schedule**.

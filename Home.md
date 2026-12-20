@@ -34,7 +34,7 @@ There is no account. There are no ads. No network is used unless you ask to sear
 ## Good to know
 
 - FreeLift works offline. It uses the network only when you ask to search for or download a language pack in the language picker; it connects only to GitHub and sends no workout or profile data.
-- The app comes in English, Korean, and Vietnamese. You can follow the phone language or choose a language in **Settings > Language**. The language picker can also search for and download more languages from GitHub after you confirm. Unsupported phone languages use English.
+- English and Korean are built in. Other languages, including Vietnamese, are downloaded with their localized built-in program templates from GitHub in the language picker after you confirm. You can follow the phone language or choose a language in **Settings > Language**. Changing the language updates built-in programs automatically, while custom programs stay as you wrote them. Unsupported phone languages use English.
 - You can export a JSON backup at any time from **Settings > Backup**.
 - FreeLift is not a medical device. Talk to a doctor before you start a program if you have pain or a health condition.
 
