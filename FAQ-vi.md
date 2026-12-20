@@ -65,7 +65,7 @@ Không. FreeLift là ứng dụng ghi chép buổi tập, không phải thiết 
 
 ## Làm sao báo lỗi hoặc đề xuất tính năng?
 
-Dùng [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). Kho lưu trữ công khai và Issues đang bật, nên bất kỳ ai có tài khoản GitHub đều có thể mở issue. Với lỗi, hãy ghi phiên bản ứng dụng, phiên bản Android và các bước tái hiện. Với vấn đề bảo mật, hãy làm theo [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/SECURITY.md) thay vì mở issue công khai.
+Dùng [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). Kho lưu trữ công khai và Issues đang bật, nên bất kỳ ai có tài khoản GitHub đều có thể mở issue. Với lỗi, hãy ghi phiên bản ứng dụng, phiên bản Android và các bước tái hiện. Với vấn đề bảo mật, hãy làm theo [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md) thay vì mở issue công khai.
 
 ---
 

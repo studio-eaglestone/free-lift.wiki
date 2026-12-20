@@ -65,7 +65,7 @@ FreeLift는 앱 스토어에 없습니다. 새 버전은 [Releases 페이지](ht
 
 ## 버그를 신고하거나 기능을 요청하려면?
 
-[GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues)를 이용하세요. 저장소가 공개되어 있고 Issues가 켜져 있어 GitHub 계정이 있으면 누구나 이슈를 만들 수 있습니다. 버그라면 앱 버전, Android 버전, 재현 방법을 적어 주세요. 보안 문제는 공개 이슈를 만들지 말고 [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/SECURITY.md)를 따르세요.
+[GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues)를 이용하세요. 저장소가 공개되어 있고 Issues가 켜져 있어 GitHub 계정이 있으면 누구나 이슈를 만들 수 있습니다. 버그라면 앱 버전, Android 버전, 재현 방법을 적어 주세요. 보안 문제는 공개 이슈를 만들지 말고 [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md)를 따르세요.
 
 ---
 
