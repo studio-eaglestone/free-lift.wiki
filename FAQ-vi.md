@@ -8,11 +8,11 @@ Có. FreeLift hoàn toàn miễn phí. Không có tài khoản, quảng cáo hay
 
 ## FreeLift có cần kết nối internet không?
 
-Không. FreeLift hoạt động hoàn toàn trên điện thoại và không có quyền internet. Ứng dụng chỉ đọc hoặc ghi tệp khi bạn chọn xuất bản sao lưu hoặc nhập lịch sử.
+Không cần cho buổi tập. FreeLift hoạt động ngoại tuyến và không có truyền dữ liệu mạng chạy nền. Ứng dụng chỉ dùng internet khi bạn xác nhận **Tìm thêm ngôn ngữ** hoặc tải gói ngôn ngữ trong bảng chọn ngôn ngữ, và chỉ kết nối với GitHub. Ứng dụng cũng chỉ đọc hoặc ghi tệp khi bạn chọn xuất bản sao lưu hoặc nhập lịch sử.
 
 ## Dữ liệu của tôi được lưu ở đâu?
 
-Lịch sử, hồ sơ, mức tạ, chương trình và cài đặt được lưu trong vùng lưu trữ riêng của ứng dụng FreeLift trên điện thoại. Không có dữ liệu nào được gửi lên máy chủ. Nếu bạn gỡ FreeLift hoặc đặt lại dữ liệu ứng dụng, hãy xuất bản sao lưu trước.
+Lịch sử, hồ sơ, mức tạ, chương trình và cài đặt được lưu trong vùng lưu trữ riêng của ứng dụng FreeLift trên điện thoại. Gói ngôn ngữ đã tải cũng được lưu tạm trong vùng lưu trữ riêng của ứng dụng. Không có dữ liệu nào được gửi lên máy chủ. Nếu bạn gỡ FreeLift hoặc đặt lại dữ liệu ứng dụng, hãy xuất bản sao lưu trước.
 
 ## Làm sao chuyển dữ liệu sang điện thoại mới?
 
@@ -53,7 +53,7 @@ Hãy kiểm tra các điểm sau:
 
 ## FreeLift hỗ trợ ngôn ngữ và đơn vị nào?
 
-FreeLift có tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể đổi ngôn ngữ trong **Cài đặt > Ngôn ngữ** hoặc chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Nếu ngôn ngữ điện thoại không được hỗ trợ, FreeLift dùng tiếng Anh. Mức tạ hiển thị theo kg hoặc lb trong **Cài đặt > Đơn vị tạ**.
+FreeLift có sẵn tiếng Hàn, tiếng Anh và tiếng Việt. Mở bảng chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ** để tìm cục bộ, hoặc xác nhận **Tìm thêm ngôn ngữ** để lấy danh sách từ GitHub và tải gói ngôn ngữ. Gói đã tải hoạt động ngoại tuyến và có thể xóa trong bảng chọn. Bạn cũng có thể chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Nếu ngôn ngữ điện thoại không được hỗ trợ, FreeLift dùng tiếng Anh. Mức tạ hiển thị theo kg hoặc lb trong **Cài đặt > Đơn vị tạ**.
 
 ## Làm sao cập nhật FreeLift?
 

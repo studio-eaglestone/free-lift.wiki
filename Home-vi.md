@@ -4,7 +4,7 @@
 
 FreeLift là ứng dụng ghi chép tập sức mạnh miễn phí, không quảng cáo cho Android. Ứng dụng lưu chương trình, hiệp tập, hẹn giờ nghỉ, máy tính đĩa tạ và tiến độ ngay trên điện thoại.
 
-Không có tài khoản. Không có quảng cáo. FreeLift không có quyền truy cập internet, nên dữ liệu của bạn chỉ nằm trên thiết bị.
+Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ. FreeLift chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ.
 
 **Tải FreeLift:** [Bản phát hành mới nhất](https://github.com/studio-eaglestone/free-lift/releases/latest)
 
@@ -33,8 +33,8 @@ Không có tài khoản. Không có quảng cáo. FreeLift không có quyền tr
 
 ## Nên biết
 
-- FreeLift hoạt động hoàn toàn ngoại tuyến.
-- Ứng dụng có tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
+- FreeLift hoạt động ngoại tuyến. Ứng dụng chỉ dùng mạng khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ trong bảng chọn ngôn ngữ; ứng dụng chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ.
+- Ứng dụng có sẵn tiếng Hàn, tiếng Anh và tiếng Việt. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Bảng chọn ngôn ngữ cũng có thể tìm và tải thêm ngôn ngữ từ GitHub sau khi bạn xác nhận. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
 - Bạn có thể xuất bản sao lưu JSON bất cứ lúc nào trong **Cài đặt > Sao lưu**.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
 

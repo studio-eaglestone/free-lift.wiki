@@ -25,7 +25,7 @@ Mỗi bản phát hành có tệp `FreeLift-v<version>.apk.sha256`. Bạn có th
 
 Mở FreeLift để bắt đầu thiết lập chào mừng. Bạn có thể nhận gợi ý mức tạ bắt đầu hoặc bỏ qua thiết lập và dùng mức tạ mặc định. Xem [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) cho các bước đầu tiên.
 
-Dữ liệu của bạn nằm trên điện thoại. FreeLift không có tài khoản và không có quyền internet. Để giữ một bản sao dữ liệu, hãy xuất bản sao lưu trong **Cài đặt > Sao lưu**.
+Dữ liệu của bạn nằm trên điện thoại. FreeLift không có tài khoản và chỉ dùng mạng khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ từ GitHub. Để giữ một bản sao dữ liệu, hãy xuất bản sao lưu trong **Cài đặt > Sao lưu**.
 
 FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
 

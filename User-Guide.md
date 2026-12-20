@@ -16,7 +16,7 @@ This guide covers the four tabs in FreeLift, from first launch to backups.
 
 ## First launch
 
-When you open FreeLift for the first time, the welcome screen lets you choose your language. Tap the language button to open the language picker. You can search by language name and choose **Follow system language** to use your phone language. You can change it later in **Settings > Language**.
+When you open FreeLift for the first time, the welcome screen lets you choose your language. Tap the language button to open the language picker. You can search locally by language name and choose **Follow system language** to use your phone language. Use **Search for more languages** to fetch the GitHub list and download a pack after you confirm. You can change it later in **Settings > Language**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/06-language-en.png" width="300" alt="FreeLift language picker with search, Follow system language, and the language list"><br>
@@ -174,7 +174,7 @@ The **History** tab collects your progress in one place.
   <sub>Settings tab: language, weight unit, rest time, and warm-up.</sub>
 </p>
 
-- **Language:** English, 한국어, or Tiếng Việt. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language. If the phone language has no language pack, the app uses English.
+- **Language:** English, 한국어, or Tiếng Việt built in. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language, or choose **Search for more languages** to get the GitHub list and download, update, or remove language packs. Downloaded packs are stored on your phone and work offline. If the phone language has no language pack, the app uses English.
 - **Weight unit:** kg or lb. This changes weights, weight increases, and the calculators.
 - **Default rest time:** choose how long the rest timer runs after a set.
 - **Loaded program settings:** turn **Show warm-up sets** on or off, and choose your **Workout schedule**.
@@ -196,15 +196,15 @@ Open **Settings > Backup** to manage your data.
   - A FreeLift backup restores your saved data. It replaces the app data you have now.
   - A CSV or JSON history file adds workouts to your history and skips sessions that already exist.
 
-Language, weight unit, default rest time, warm-up display, and workout reminder settings are not included in the JSON backup. After you restore a backup on a new phone, set them again in Settings.
+Language, weight unit, default rest time, warm-up display, and workout reminder settings are not included in the JSON backup. Downloaded language packs are cache and are not included either. After you restore a backup on a new phone, set them again in Settings or download the language pack again.
 
 If a file cannot be read, FreeLift shows **Could not read the history file.**
 
 ## Privacy and safety
 
-- FreeLift runs fully on your phone. It has no account, no server, no cloud sync, no ads, and no analytics.
-- The app has no internet permission. Your data does not leave your phone unless you choose to export or import a file.
-- FreeLift uses the vibration for the rest timer, local notifications for workout reminders, and restores reminders after the phone restarts.
+- FreeLift runs on your phone. It has no account, no server, no cloud sync, no ads, and no analytics.
+- No network is used unless you ask to search for or download a language pack. FreeLift connects only to GitHub and sends no workout or profile data. Your data does not leave your phone unless you choose to export a file or ask for a language pack.
+- FreeLift uses the vibration for the rest timer, local notifications for workout reminders, restores reminders after the phone restarts, and uses the internet and network state permissions only for language pack searches and downloads you confirm.
 - FreeLift is not a medical device. Talk to a doctor before you start a program if you have pain or a health condition.
 
 See the [Privacy details](https://github.com/studio-eaglestone/free-lift/blob/main/docs/privacy.md) in the main repository.

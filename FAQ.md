@@ -8,11 +8,11 @@ Yes. FreeLift is completely free. There are no accounts, ads, or paid tiers.
 
 ## Does FreeLift need an internet connection?
 
-No. FreeLift runs fully on your phone and has no internet permission. It only reads or writes a file when you choose to export a backup or import history.
+Not for workouts. FreeLift works offline and has no background network traffic. It uses the internet only when you confirm **Search for more languages** or a language pack download in the language picker, and it connects only to GitHub. It also reads or writes a file only when you choose to export a backup or import history.
 
 ## Where is my data stored?
 
-Your records, profile, weights, programs, and settings are stored on your phone in FreeLift's private app storage. Nothing is sent to a server. If you uninstall FreeLift or reset app data, export a backup first.
+Your records, profile, weights, programs, and settings are stored on your phone in FreeLift's private app storage. Downloaded language packs are cached in app-private storage too. Nothing is sent to a server. If you uninstall FreeLift or reset app data, export a backup first.
 
 ## How do I move my data to a new phone?
 
@@ -53,7 +53,7 @@ Check these points:
 
 ## Which languages and units does FreeLift support?
 
-FreeLift is available in English, Korean, and Vietnamese. You can change the language in **Settings > Language** or choose **Follow system language** to use your phone language. If your phone language has no language pack, FreeLift uses English. Weights can be shown in kg or lb in **Settings > Weight unit**.
+FreeLift comes with English, Korean, and Vietnamese. Open the language picker in **Settings > Language** to search locally, or confirm **Search for more languages** to fetch the GitHub list and download a language pack. Downloaded packs work offline and can be removed in the picker. You can also choose **Follow system language** to use your phone language. If your phone language has no language pack, FreeLift uses English. Weights can be shown in kg or lb in **Settings > Weight unit**.
 
 ## How do I update FreeLift?
 

@@ -16,7 +16,7 @@ Hướng dẫn này mô tả bốn tab của FreeLift, từ lần đầu mở �
 
 ## Lần đầu mở ứng dụng
 
-Khi bạn mở FreeLift lần đầu, màn hình chào mừng cho phép chọn ngôn ngữ. Nhấn nút ngôn ngữ để mở bảng chọn ngôn ngữ. Bạn có thể tìm theo tên ngôn ngữ và chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Bạn có thể đổi sau trong **Cài đặt > Ngôn ngữ**.
+Khi bạn mở FreeLift lần đầu, màn hình chào mừng cho phép chọn ngôn ngữ. Nhấn nút ngôn ngữ để mở bảng chọn ngôn ngữ. Bạn có thể tìm cục bộ theo tên ngôn ngữ và chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Dùng **Tìm thêm ngôn ngữ** để lấy danh sách từ GitHub và tải gói ngôn ngữ sau khi bạn xác nhận. Bạn có thể đổi sau trong **Cài đặt > Ngôn ngữ**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/studio-eaglestone/free-lift/screenshots/06-language-vi.png" width="300" alt="Bảng chọn ngôn ngữ FreeLift với tìm kiếm và Theo ngôn ngữ hệ thống"><br>
@@ -174,7 +174,7 @@ Tab **Lịch sử** tập hợp tiến độ của bạn ở một nơi.
   <sub>Tab Cài đặt: ngôn ngữ, đơn vị tạ, thời gian nghỉ và khởi động.</sub>
 </p>
 
-- **Ngôn ngữ:** English, 한국어 hoặc Tiếng Việt. Nhấn dòng ngôn ngữ để mở bảng chọn có tìm kiếm. Chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại. Nếu ngôn ngữ điện thoại không được hỗ trợ, ứng dụng dùng tiếng Anh.
+- **Ngôn ngữ:** English, 한국어 hoặc Tiếng Việt có sẵn. Nhấn dòng ngôn ngữ để mở bảng chọn có tìm kiếm. Chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại, hoặc chọn **Tìm thêm ngôn ngữ** để lấy danh sách từ GitHub và tải, cập nhật hoặc xóa gói ngôn ngữ. Gói đã tải được lưu trên điện thoại và hoạt động ngoại tuyến. Nếu ngôn ngữ điện thoại không được hỗ trợ, ứng dụng dùng tiếng Anh.
 - **Đơn vị tạ:** kg hoặc lb. Thay đổi áp dụng cho mức tạ, mức tăng và máy tính.
 - **Thời gian nghỉ mặc định:** chọn thời gian hẹn giờ nghỉ chạy sau mỗi hiệp.
 - **Cài đặt chương trình đang dùng:** bật hoặc tắt **Hiển thị hiệp khởi động** và chọn **Lịch tập**.
@@ -196,15 +196,15 @@ Mở **Cài đặt > Sao lưu** để quản lý dữ liệu.
   - Bản sao lưu FreeLift khôi phục dữ liệu đã lưu và thay thế dữ liệu hiện tại.
   - Tệp CSV hoặc JSON thêm buổi tập vào lịch sử và bỏ qua các buổi tập đã có.
 
-Ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập không có trong bản sao lưu JSON. Sau khi khôi phục trên điện thoại mới, hãy đặt lại trong Cài đặt.
+Ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập không có trong bản sao lưu JSON. Gói ngôn ngữ đã tải cũng là bộ đệm và không có trong bản sao lưu. Sau khi khôi phục trên điện thoại mới, hãy đặt lại trong Cài đặt hoặc tải lại gói ngôn ngữ.
 
 Nếu không đọc được tệp, FreeLift hiển thị **Không thể đọc tệp lịch sử.**
 
 ## Quyền riêng tư và an toàn
 
-- FreeLift chạy hoàn toàn trên điện thoại. Không có tài khoản, máy chủ, đồng bộ đám mây, quảng cáo hay phân tích.
-- Ứng dụng không có quyền internet. Dữ liệu không rời điện thoại trừ khi bạn chọn xuất hoặc nhập tệp.
-- FreeLift dùng rung cho hẹn giờ nghỉ, thông báo cục bộ cho nhắc tập và khôi phục nhắc khi điện thoại khởi động lại.
+- FreeLift chạy trên điện thoại. Không có tài khoản, máy chủ, đồng bộ đám mây, quảng cáo hay phân tích.
+- Không dùng mạng trừ khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ. FreeLift chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ. Dữ liệu không rời điện thoại trừ khi bạn chọn xuất tệp hoặc yêu cầu gói ngôn ngữ.
+- FreeLift dùng rung cho hẹn giờ nghỉ, thông báo cục bộ cho nhắc tập, khôi phục nhắc khi điện thoại khởi động lại, và chỉ dùng quyền internet và trạng thái mạng cho việc tìm và tải gói ngôn ngữ mà bạn xác nhận.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
 
 Xem [Chi tiết quyền riêng tư](https://github.com/studio-eaglestone/free-lift/blob/main/docs/privacy.md) trong kho lưu trữ chính.
