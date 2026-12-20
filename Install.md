@@ -17,6 +17,8 @@ FreeLift is available for Android 8.0 and newer. It is not in an app store. You 
 3. Open the downloaded APK. If Android blocks the install, allow **Install unknown apps** for the app that opened it (your browser or file manager).
 4. Tap **Install**.
 
+If Android says “App not installed as package conflicts with an existing package”, see [Troubleshooting](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting).
+
 ## Check the download (optional)
 
 Each release includes `FreeLift-v<version>.apk.sha256`. You can use it to check the downloaded APK's SHA-256 hash.

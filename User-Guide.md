@@ -196,7 +196,7 @@ Open **Settings > Backup** to manage your data.
   - A FreeLift backup restores your saved data. It replaces the app data you have now.
   - A CSV or JSON history file adds workouts to your history and skips sessions that already exist.
 
-Language, weight unit, default rest time, warm-up display, and workout reminder settings are not included in the JSON backup. Downloaded language packs are cache and are not included either. After you restore a backup on a new phone, set them again in Settings or download the language pack again.
+Workout history, custom programs, and settings such as language, weight unit, default rest time, warm-up display, and workout reminders are restored from a FreeLift backup. Downloaded language packs are cache and are not included; if the saved pack is not installed, the app follows the system language. Backups from older versions do not contain settings, so importing one keeps the current settings.
 
 If a file cannot be read, FreeLift shows **Could not read the history file.**
 

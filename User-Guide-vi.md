@@ -196,7 +196,7 @@ Mở **Cài đặt > Sao lưu** để quản lý dữ liệu.
   - Bản sao lưu FreeLift khôi phục dữ liệu đã lưu và thay thế dữ liệu hiện tại.
   - Tệp CSV hoặc JSON thêm buổi tập vào lịch sử và bỏ qua các buổi tập đã có.
 
-Ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập không có trong bản sao lưu JSON. Gói ngôn ngữ đã tải cũng là bộ đệm và không có trong bản sao lưu. Sau khi khôi phục trên điện thoại mới, hãy đặt lại trong Cài đặt hoặc tải lại gói ngôn ngữ.
+Lịch sử tập, chương trình tự tạo và các cài đặt như ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập được khôi phục từ bản sao lưu FreeLift. Gói ngôn ngữ đã tải là bộ đệm và không có trong bản sao lưu. Nếu gói đã lưu chưa được cài, ứng dụng sẽ theo ngôn ngữ hệ thống. Bản sao lưu từ phiên bản cũ không có cài đặt, nên khi nhập sẽ giữ cài đặt hiện tại.
 
 Nếu không đọc được tệp, FreeLift hiển thị **Không thể đọc tệp lịch sử.**
 

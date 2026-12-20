@@ -21,6 +21,7 @@ Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi 
 - [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) — Yêu cầu, tải xuống và các bước cài đặt.
 - [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) — Lần đầu mở ứng dụng, buổi tập, chương trình, lịch sử, cài đặt và sao lưu.
 - [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) — Câu hỏi về dữ liệu, quyền riêng tư, nhắc tập và cập nhật.
+- [Khắc phục sự cố](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-vi) — Sửa lỗi cài đặt, kể cả xung đột gói.
 
 ## Tổng quan nhanh
 

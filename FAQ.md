@@ -20,7 +20,7 @@ Your records, profile, weights, programs, and settings are stored on your phone 
 2. Save the backup file somewhere you can open on the new phone.
 3. On the new phone, install FreeLift, open **Settings > Backup**, tap **Import history**, and pick the backup file.
 
-A FreeLift backup replaces your current saved data with the backup. Language, weight unit, default rest time, warm-up display, and workout reminder settings are not in the backup, so set them again on the new phone.
+A FreeLift backup replaces your current saved data with the backup. Workout history, custom programs, and settings such as language, weight unit, default rest time, warm-up display, and workout reminders are restored when they are in the backup. Downloaded language packs are not in the backup; if the saved pack is not installed, the app follows the system language. Backups from older versions do not contain settings, so importing one keeps the current settings.
 
 ## Can I sync FreeLift between phones?
 
@@ -65,7 +65,11 @@ No. FreeLift is a workout log, not a medical device, and it does not give medica
 
 ## How do I report a bug or request a feature?
 
-Use [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). The repository is public and Issues are enabled, so anyone with a GitHub account can open an issue. Include the app version, Android version, and steps to reproduce a bug. For security problems, follow [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md) instead of opening a public issue.
+Use [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). FreeLift is owned and maintained only by its author. The repository is public and Issues are enabled, so anyone with a GitHub account can open an issue. Bug reports and feature requests are welcome.
+
+For a bug, include the app version, Android version, and steps to reproduce it. Do not include personal data. GitHub allows forks and pull requests, but the author does not merge outside changes; issue reports and ideas are the supported way to contribute. A Discord community is planned for later.
+
+For security problems, report them privately as described in [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md), not in a public issue.
 
 ---
 

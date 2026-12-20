@@ -20,7 +20,7 @@ Lịch sử, hồ sơ, mức tạ, chương trình và cài đặt được lưu
 2. Lưu tệp sao lưu vào nơi bạn có thể mở trên điện thoại mới.
 3. Trên điện thoại mới, cài FreeLift, mở **Cài đặt > Sao lưu**, nhấn **Nhập lịch sử** và chọn tệp sao lưu.
 
-Bản sao lưu FreeLift thay thế dữ liệu hiện tại bằng nội dung sao lưu. Ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập không có trong bản sao lưu, nên hãy đặt lại trên điện thoại mới.
+Bản sao lưu FreeLift thay thế dữ liệu hiện tại bằng nội dung sao lưu. Lịch sử tập, chương trình tự tạo và các cài đặt như ngôn ngữ, đơn vị tạ, thời gian nghỉ mặc định, hiển thị khởi động và nhắc tập được khôi phục nếu có trong bản sao lưu. Gói ngôn ngữ đã tải không có trong bản sao lưu; nếu gói đã lưu chưa được cài, ứng dụng sẽ theo ngôn ngữ hệ thống. Bản sao lưu từ phiên bản cũ không có cài đặt, nên khi nhập sẽ giữ cài đặt hiện tại.
 
 ## Tôi có thể đồng bộ FreeLift giữa các điện thoại không?
 
@@ -65,7 +65,11 @@ Không. FreeLift là ứng dụng ghi chép buổi tập, không phải thiết 
 
 ## Làm sao báo lỗi hoặc đề xuất tính năng?
 
-Dùng [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). Kho lưu trữ công khai và Issues đang bật, nên bất kỳ ai có tài khoản GitHub đều có thể mở issue. Với lỗi, hãy ghi phiên bản ứng dụng, phiên bản Android và các bước tái hiện. Với vấn đề bảo mật, hãy làm theo [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md) thay vì mở issue công khai.
+Dùng [GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues). FreeLift thuộc sở hữu và do tác giả duy nhất bảo trì. Kho lưu trữ công khai và Issues đang bật, nên bất kỳ ai có tài khoản GitHub đều có thể mở issue. Báo lỗi và đề xuất tính năng luôn được chào đón.
+
+Với lỗi, hãy ghi phiên bản ứng dụng, phiên bản Android và các bước tái hiện. Không ghi thông tin cá nhân. GitHub cho phép fork và pull request, nhưng tác giả không hợp nhất thay đổi từ bên ngoài; báo lỗi và ý tưởng qua issue là cách đóng góp được hỗ trợ. Cộng đồng Discord dự kiến sẽ mở sau.
+
+Với vấn đề bảo mật, hãy báo riêng theo [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md), không mở issue công khai.
 
 ---
 

@@ -20,7 +20,7 @@
 2. 백업 파일을 새 휴대폰에서 열 수 있는 위치에 저장합니다.
 3. 새 휴대폰에서 FreeLift를 설치하고 **설정 > 백업**을 연 뒤 **기록 가져오기**를 누르고 백업 파일을 고릅니다.
 
-FreeLift 백업은 지금 저장된 데이터를 백업 내용으로 바꿉니다. 언어, 무게 단위, 기본 휴식 시간, 웜업 표시, 운동 알림 설정은 백업에 포함되지 않으므로 새 휴대폰에서 다시 설정하세요.
+FreeLift 백업은 지금 저장된 데이터를 백업 내용으로 바꿉니다. 운동 기록, 직접 만든 프로그램, 언어·무게 단위·기본 휴식 시간·웜업 표시·운동 알림 같은 설정은 백업에 있으면 복원됩니다. 내려받은 언어 팩은 백업에 포함되지 않으며, 저장된 언어 팩이 설치되어 있지 않으면 앱이 시스템 언어를 따릅니다. 예전 버전 백업에는 설정이 없으므로 가져와도 현재 설정이 유지됩니다.
 
 ## 휴대폰끼리 동기화할 수 있나요?
 
@@ -65,7 +65,11 @@ FreeLift는 앱 스토어에 없습니다. 새 버전은 [Releases 페이지](ht
 
 ## 버그를 신고하거나 기능을 요청하려면?
 
-[GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues)를 이용하세요. 저장소가 공개되어 있고 Issues가 켜져 있어 GitHub 계정이 있으면 누구나 이슈를 만들 수 있습니다. 버그라면 앱 버전, Android 버전, 재현 방법을 적어 주세요. 보안 문제는 공개 이슈를 만들지 말고 [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md)를 따르세요.
+[GitHub Issues](https://github.com/studio-eaglestone/free-lift/issues)를 이용하세요. FreeLift는 작성자 한 사람이 소유하고 관리합니다. 저장소가 공개되어 있고 Issues가 켜져 있어 GitHub 계정이 있으면 누구나 이슈를 만들 수 있습니다. 버그 신고와 기능 요청을 환영합니다.
+
+버그라면 앱 버전, Android 버전, 재현 방법을 적어 주세요. 개인정보는 적지 마세요. GitHub는 포크와 끌어오기 요청(pull request)을 허용하지만, 작성자는 외부 변경을 합치지 않습니다. 이슈 신고와 아이디어가 지원되는 기여 방법입니다. Discord 커뮤니티는 나중에 열 예정입니다.
+
+보안 문제는 공개 이슈를 만들지 말고 [SECURITY.md](https://github.com/studio-eaglestone/free-lift/blob/main/docs/SECURITY.md)에 적힌 대로 비공개로 알려 주세요.
 
 ---
 

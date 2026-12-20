@@ -21,6 +21,7 @@ There is no account. There are no ads. No network is used unless you ask to sear
 - [Install](https://github.com/studio-eaglestone/free-lift/wiki/Install) — Requirements, download, and installation steps.
 - [User Guide](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) — First launch, workouts, programs, progress, settings, and backups.
 - [FAQ](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) — Common questions about data, privacy, reminders, and updates.
+- [Troubleshooting](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting) — Fix install errors, including package conflicts.
 
 ## Quick overview
 

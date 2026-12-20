@@ -17,6 +17,8 @@ FreeLift는 Android 8.0 이상에서 쓸 수 있습니다. 앱 스토어에는 �
 3. 내려받은 APK를 엽니다. Android가 설치를 막으면 APK를 연 앱(브라우저나 파일 관리자)에 **출처를 알 수 없는 앱 설치**를 허용하세요.
 4. **설치**를 누릅니다.
 
+Android에서 "패키지가 기존 패키지와 충돌하여 앱이 설치되지 않음" 오류가 나오면 [문제 해결](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-ko)을 보세요.
+
 ## 다운로드 확인 (선택)
 
 각 릴리스에는 `FreeLift-v<version>.apk.sha256` 파일이 있습니다. 내려받은 APK의 SHA-256 해시를 확인하는 데 쓸 수 있습니다.

@@ -21,6 +21,7 @@ FreeLift는 광고 없는 무료 Android 근력 운동 기록 앱입니다. 프�
 - [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) — 요구 사항, 다운로드, 설치 방법.
 - [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) — 첫 실행, 운동, 프로그램, 기록, 설정, 백업.
 - [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) — 데이터, 개인정보, 알림, 업데이트에 관한 질문.
+- [문제 해결](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-ko) — 패키지 충돌 등 설치 문제 해결.
 
 ## 한눈에 보기
 

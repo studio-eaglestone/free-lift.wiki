@@ -17,6 +17,8 @@ FreeLift dành cho Android 8.0 trở lên. Ứng dụng không có trên cửa h
 3. Mở tệp APK vừa tải. Nếu Android chặn cài đặt, hãy cho phép **Cài đặt ứng dụng không xác định** cho ứng dụng đã mở tệp (trình duyệt hoặc trình quản lý tệp).
 4. Nhấn **Cài đặt**.
 
+Nếu Android báo "Ứng dụng không được cài đặt vì gói xung đột với một gói hiện có", hãy xem [Khắc phục sự cố](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-vi).
+
 ## Kiểm tra tệp tải (không bắt buộc)
 
 Mỗi bản phát hành có tệp `FreeLift-v<version>.apk.sha256`. Bạn có thể dùng tệp này để kiểm tra mã băm SHA-256 của APK đã tải.
