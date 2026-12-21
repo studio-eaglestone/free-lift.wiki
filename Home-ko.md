@@ -1,6 +1,6 @@
 # FreeLift 사용 설명서
 
-**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi)
+**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja)
 
 FreeLift는 광고 없는 무료 Android 근력 운동 기록 앱입니다. 프로그램, 세트, 휴식 타이머, 플레이트 계산기, 성장 기록을 모두 휴대폰에 저장합니다.
 
@@ -15,6 +15,7 @@ FreeLift는 광고 없는 무료 Android 근력 운동 기록 앱입니다. 프�
 | English | [Home](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [Install](https://github.com/studio-eaglestone/free-lift/wiki/Install) · [User Guide](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [FAQ](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) |
 | 한국어 | [홈](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) |
 | Tiếng Việt | [Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) · [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) |
+| 日本語 | [ホーム](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [インストール](https://github.com/studio-eaglestone/free-lift/wiki/Install-ja) · [ユーザーガイド](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [よくある質問](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja) |
 
 ## 설명서 목차
 
@@ -35,7 +36,7 @@ FreeLift는 광고 없는 무료 Android 근력 운동 기록 앱입니다. 프�
 ## 알아 두세요
 
 - FreeLift는 오프라인으로 동작합니다. 언어 선택 창에서 언어 팩을 검색하거나 내려받도록 요청할 때만 네트워크를 쓰며, GitHub에만 연결하고 운동 기록이나 프로필 데이터는 보내지 않습니다.
-- 앱에는 한국어와 영어가 기본으로 들어 있습니다. 베트남어 등 다른 언어는 언어 선택 창에서 확인 후 GitHub에서 내장 프로그램 템플릿과 함께 내려받습니다. **설정 > 언어**에서 언어를 고르거나 휴대폰 언어를 따르게 할 수 있습니다. 언어를 바꾸면 내장 프로그램이 자동으로 바뀌며 직접 만든 프로그램은 그대로 남습니다. 지원하지 않는 휴대폰 언어는 영어를 씁니다.
+- 앱에는 한국어와 영어가 기본으로 들어 있습니다. 베트남어, 일본어 등 다른 언어는 언어 선택 창에서 확인 후 GitHub에서 내장 프로그램 템플릿과 함께 내려받습니다. **설정 > 언어**에서 언어를 고르거나 휴대폰 언어를 따르게 할 수 있습니다. 언어를 바꾸면 내장 프로그램이 자동으로 바뀌며 직접 만든 프로그램은 그대로 남습니다. 지원하지 않는 휴대폰 언어는 영어를 씁니다.
 - **설정 > 백업**에서 언제든 JSON 백업을 내보낼 수 있습니다. 백업에는 기록과 직접 만든 프로그램뿐 아니라 설정도 포함됩니다.
 - 휴식 타이머는 복싱 벨 소리를 내고, 운동을 마치면 짧은 색종이 축하 효과와 환호 소리가 나옵니다. 둘 다 **설정 > 운동 피드백**에서 끌 수 있습니다.
 - FreeLift는 의료기기가 아닙니다. 통증이나 질환이 있으면 운동 전에 의사와 상담하세요.

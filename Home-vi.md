@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng FreeLift
 
-**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · Tiếng Việt
+**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · Tiếng Việt · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja)
 
 FreeLift là ứng dụng ghi chép tập sức mạnh miễn phí, không quảng cáo cho Android. Ứng dụng lưu chương trình, hiệp tập, hẹn giờ nghỉ, máy tính đĩa tạ và tiến độ ngay trên điện thoại.
 
@@ -15,6 +15,7 @@ Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi 
 | English | [Home](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [Install](https://github.com/studio-eaglestone/free-lift/wiki/Install) · [User Guide](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [FAQ](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) |
 | 한국어 | [홈](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) |
 | Tiếng Việt | [Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) · [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) |
+| 日本語 | [ホーム](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [インストール](https://github.com/studio-eaglestone/free-lift/wiki/Install-ja) · [ユーザーガイド](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [よくある質問](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja) |
 
 ## Mục lục
 
@@ -35,7 +36,7 @@ Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi 
 ## Nên biết
 
 - FreeLift hoạt động ngoại tuyến. Ứng dụng chỉ dùng mạng khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ trong bảng chọn ngôn ngữ; ứng dụng chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ.
-- Ứng dụng có sẵn tiếng Anh và tiếng Hàn. Các ngôn ngữ khác, kể cả tiếng Việt, được tải cùng mẫu chương trình có sẵn đã bản địa hóa từ GitHub trong bảng chọn ngôn ngữ sau khi bạn xác nhận. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Khi đổi ngôn ngữ, chương trình có sẵn tự chuyển theo; chương trình tự tạo giữ nguyên. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
+- Ứng dụng có sẵn tiếng Anh và tiếng Hàn. Các ngôn ngữ khác, kể cả tiếng Việt và tiếng Nhật, được tải cùng mẫu chương trình có sẵn đã bản địa hóa từ GitHub trong bảng chọn ngôn ngữ sau khi bạn xác nhận. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Khi đổi ngôn ngữ, chương trình có sẵn tự chuyển theo; chương trình tự tạo giữ nguyên. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
 - Bạn có thể xuất bản sao lưu JSON bất cứ lúc nào trong **Cài đặt > Sao lưu**. Bản sao lưu có cả cài đặt cùng lịch sử và chương trình tự tạo.
 - Hẹn giờ nghỉ phát tiếng chuông võ, và khi xong buổi tập ứng dụng hiện pháo giấy chúc mừng ngắn kèm âm thanh cổ vũ. Bạn có thể tắt cả hai trong **Cài đặt > Phản hồi buổi tập**.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.
