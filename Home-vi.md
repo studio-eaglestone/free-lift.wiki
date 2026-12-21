@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng FreeLift
 
-**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · Tiếng Việt · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · [தமிழ்](https://github.com/studio-eaglestone/free-lift/wiki/Home-ta)
+**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · Tiếng Việt · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · [தமிழ்](https://github.com/studio-eaglestone/free-lift/wiki/Home-ta) · [ไทย](https://github.com/studio-eaglestone/free-lift/wiki/Home-th)
 
 FreeLift là ứng dụng ghi chép tập sức mạnh miễn phí, không quảng cáo cho Android. Ứng dụng lưu chương trình, hiệp tập, hẹn giờ nghỉ, máy tính đĩa tạ và tiến độ ngay trên điện thoại.
 
@@ -18,6 +18,7 @@ Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi 
 | 日本語 | [ホーム](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [インストール](https://github.com/studio-eaglestone/free-lift/wiki/Install-ja) · [ユーザーガイド](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [よくある質問](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja) |
 | हिन्दी | [होम](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · [इंस्टॉल](https://github.com/studio-eaglestone/free-lift/wiki/Install-hi) · [उपयोग गाइड](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi) · [सामान्य प्रश्न](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-hi) |
 | தமிழ் | [முகப்பு](https://github.com/studio-eaglestone/free-lift/wiki/Home-ta) · [நிறுவல்](https://github.com/studio-eaglestone/free-lift/wiki/Install-ta) · [பயன்பாட்டு வழிகாட்டி](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ta) · [அடிக்கடி கேட்கப்படும் கேள்விகள்](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ta) |
+| ไทย | [หน้าแรก](https://github.com/studio-eaglestone/free-lift/wiki/Home-th) · [ติดตั้ง](https://github.com/studio-eaglestone/free-lift/wiki/Install-th) · [คู่มือผู้ใช้](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-th) · [คำถามที่พบบ่อย](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-th) |
 
 ## Mục lục
 
@@ -38,7 +39,7 @@ Không có tài khoản. Không có quảng cáo. Không dùng mạng trừ khi 
 ## Nên biết
 
 - FreeLift hoạt động ngoại tuyến. Ứng dụng chỉ dùng mạng khi bạn yêu cầu tìm hoặc tải gói ngôn ngữ trong bảng chọn ngôn ngữ; ứng dụng chỉ kết nối với GitHub và không gửi dữ liệu buổi tập hay hồ sơ.
-- Ứng dụng có sẵn tiếng Anh và tiếng Hàn. Các ngôn ngữ khác, kể cả tiếng Việt, tiếng Nhật, tiếng Hindi và tiếng Tamil, được tải cùng mẫu chương trình có sẵn đã bản địa hóa từ GitHub trong bảng chọn ngôn ngữ sau khi bạn xác nhận. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Khi đổi ngôn ngữ, chương trình có sẵn tự chuyển theo; chương trình tự tạo giữ nguyên. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
+- Ứng dụng có sẵn tiếng Anh và tiếng Hàn. Các ngôn ngữ khác, kể cả tiếng Việt, tiếng Nhật, tiếng Hindi, tiếng Tamil và tiếng Thái, được tải cùng mẫu chương trình có sẵn đã bản địa hóa từ GitHub trong bảng chọn ngôn ngữ sau khi bạn xác nhận. Bạn có thể theo ngôn ngữ điện thoại hoặc chọn ngôn ngữ trong **Cài đặt > Ngôn ngữ**. Khi đổi ngôn ngữ, chương trình có sẵn tự chuyển theo; chương trình tự tạo giữ nguyên. Ngôn ngữ điện thoại không được hỗ trợ sẽ dùng tiếng Anh.
 - Bạn có thể xuất bản sao lưu JSON bất cứ lúc nào trong **Cài đặt > Sao lưu**. Bản sao lưu có cả cài đặt cùng lịch sử và chương trình tự tạo.
 - Hẹn giờ nghỉ phát tiếng chuông võ, và khi xong buổi tập ứng dụng hiện pháo giấy chúc mừng ngắn kèm âm thanh cổ vũ. Bạn có thể tắt cả hai trong **Cài đặt > Phản hồi buổi tập**.
 - FreeLift không phải thiết bị y tế. Nếu bạn bị đau hoặc có bệnh, hãy tham khảo ý kiến bác sĩ trước khi bắt đầu chương trình.

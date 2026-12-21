@@ -1,6 +1,6 @@
 # FreeLift பயனர் கையேடு
 
-**மொழி:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · தமிழ்
+**மொழி:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · தமிழ் · [ไทย](https://github.com/studio-eaglestone/free-lift/wiki/Home-th)
 
 FreeLift என்பது Android-க்கான இலவச, விளம்பரமில்லாத வலிமைப் பயிற்சிப் பதிவு. இது உங்கள் திட்டம், செட்கள், ஓய்வு டைமர், தட்டு கணிப்பான் மற்றும் முன்னேற்றத்தை உங்கள் போனில் வைத்திருக்கும்.
 
@@ -18,6 +18,7 @@ FreeLift என்பது Android-க்கான இலவச, விளம�
 | 日本語 | [ホーム](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [インストール](https://github.com/studio-eaglestone/free-lift/wiki/Install-ja) · [ユーザーガイド](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [よくある質問](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja) |
 | हिन्दी | [होम](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · [इंस्टॉल](https://github.com/studio-eaglestone/free-lift/wiki/Install-hi) · [उपयोग गाइड](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi) · [सामान्य प्रश्न](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-hi) |
 | தமிழ் | [முகப்பு](https://github.com/studio-eaglestone/free-lift/wiki/Home-ta) · [நிறுவல்](https://github.com/studio-eaglestone/free-lift/wiki/Install-ta) · [பயன்பாட்டு வழிகாட்டி](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ta) · [அடிக்கடி கேட்கப்படும் கேள்விகள்](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ta) |
+| ไทย | [หน้าแรก](https://github.com/studio-eaglestone/free-lift/wiki/Home-th) · [ติดตั้ง](https://github.com/studio-eaglestone/free-lift/wiki/Install-th) · [คู่มือผู้ใช้](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-th) · [คำถามที่พบบ่อย](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-th) |
 
 ## கையேட்டின் உள்ளடக்கம்
 
@@ -38,7 +39,7 @@ FreeLift என்பது Android-க்கான இலவச, விளம�
 ## தெரிந்துகொள்ள வேண்டியவை
 
 - FreeLift ஆஃப்லைனில் வேலை செய்கிறது. மொழி தேர்வியில் மொழிப் பொதியைத் தேடவோ பதிவிறக்கவோ நீங்கள் கேட்கும்போது மட்டுமே நெட்வொர்க்கைப் பயன்படுத்துகிறது; GitHub-உடன் மட்டுமே இணைகிறது, எந்த உடற்பயிற்சி அல்லது சுயவிவரத் தரவையும் அனுப்பாது.
-- ஆங்கிலமும் கொரியனும் உள்ளமைந்தவை. ஹிந்தி, ஜப்பானியம், தமிழ், வியட்நாமியம் உட்பட மற்ற மொழிகள், நீங்கள் உறுதிப்படுத்திய பிறகு மொழி தேர்வியில் GitHub-இல் இருந்து அவற்றின் உள்ளூர்மயமாக்கப்பட்ட உள்ளமைந்த திட்ட வார்ப்புருக்களுடன் பதிவிறக்கப்படும். போனின் மொழியைப் பின்பற்றலாம் அல்லது **அமைப்புகள் > மொழி**-இல் மொழியைத் தேர்ந்தெடுக்கலாம். மொழியை மாற்றினால் உள்ளமைந்த திட்டங்கள் தானாகப் புதுப்பிக்கப்படும்; தனிப்பயன் திட்டங்கள் நீங்கள் எழுதியதே இருக்கும். ஆதரிக்கப்படாத போன் மொழிகளுக்கு ஆங்கிலம் பயன்படுத்தப்படும்.
+- ஆங்கிலமும் கொரியனும் உள்ளமைந்தவை. ஹிந்தி, ஜப்பானியம், தமிழ், தாய், வியட்நாமியம் உட்பட மற்ற மொழிகள், நீங்கள் உறுதிப்படுத்திய பிறகு மொழி தேர்வியில் GitHub-இல் இருந்து அவற்றின் உள்ளூர்மயமாக்கப்பட்ட உள்ளமைந்த திட்ட வார்ப்புருக்களுடன் பதிவிறக்கப்படும். போனின் மொழியைப் பின்பற்றலாம் அல்லது **அமைப்புகள் > மொழி**-இல் மொழியைத் தேர்ந்தெடுக்கலாம். மொழியை மாற்றினால் உள்ளமைந்த திட்டங்கள் தானாகப் புதுப்பிக்கப்படும்; தனிப்பயன் திட்டங்கள் நீங்கள் எழுதியதே இருக்கும். ஆதரிக்கப்படாத போன் மொழிகளுக்கு ஆங்கிலம் பயன்படுத்தப்படும்.
 - **அமைப்புகள் > காப்புப்பிரதி**-இல் எப்போது வேண்டுமானாலும் JSON காப்புப்பிரதியை ஏற்றுமதி செய்யலாம். காப்புப்பிரதியில் உங்கள் வரலாறு, தனிப்பயன் திட்டங்களுடன் அமைப்புகளும் அடங்கும்.
 - ஓய்வு டைமர் பாக்சிங் மணி ஒலியை இயக்கும்; உடற்பயிற்சி முடியும்போது குறுகிய கான்ஃபெட்டி கொண்டாட்டமும் ஆரவார ஒலியும் காட்டப்படும். இரண்டையும் **அமைப்புகள் > உடற்பயிற்சி ஃபீட்பேக்**-இல் அணைக்கலாம்.
 - FreeLift மருத்துவச் சாதனம் அல்ல. வலி அல்லது உடல்நலப் பிரச்சனை இருந்தால் திட்டத்தைத் தொடங்கும் முன் மருத்துவரிடம் பேசுங்கள்.

@@ -1,6 +1,6 @@
 # よくある質問
 
-**言語:** [English](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) · 日本語 · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-hi) · [தமிழ்](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ta)
+**言語:** [English](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) · 日本語 · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-hi) · [தமிழ்](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ta) · [ไทย](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-th)
 
 ## FreeLift は無料ですか？
 
@@ -53,7 +53,7 @@ FreeLift のバックアップは、現在保存されているデータをバ�
 
 ## FreeLift はどの言語と単位に対応していますか？
 
-FreeLift には英語と韓国語が内蔵されています。ベトナム語、日本語、ヒンディー語、タミル語などその他の言語は、**設定 > 言語** の言語選択ツールから、ローカライズ済みの内蔵プログラムテンプレートと一緒に GitHub からダウンロードします。言語選択ツールを開いてローカルで検索するか、**他の言語を検索** を確認して GitHub のリストを取得し、言語パックをダウンロードしてください。言語を変更すると内蔵プログラムは自動で切り替わり、カスタムプログラムは変更されません。ダウンロードしたパックはオフラインで動作し、選択ツールから削除できます。使用中のパックを削除すると、システムの言語に従うに戻ります。**システムの言語に従う** を選んでスマートフォンの言語に従うこともできます。スマートフォンの言語に対応する言語パックがない場合、FreeLift は英語を使います。重量は **設定 > 重量単位** で kg または lb に切り替えられます。
+FreeLift には英語と韓国語が内蔵されています。ベトナム語、日本語、ヒンディー語、タミル語、タイ語などその他の言語は、**設定 > 言語** の言語選択ツールから、ローカライズ済みの内蔵プログラムテンプレートと一緒に GitHub からダウンロードします。言語選択ツールを開いてローカルで検索するか、**他の言語を検索** を確認して GitHub のリストを取得し、言語パックをダウンロードしてください。言語を変更すると内蔵プログラムは自動で切り替わり、カスタムプログラムは変更されません。ダウンロードしたパックはオフラインで動作し、選択ツールから削除できます。使用中のパックを削除すると、システムの言語に従うに戻ります。**システムの言語に従う** を選んでスマートフォンの言語に従うこともできます。スマートフォンの言語に対応する言語パックがない場合、FreeLift は英語を使います。重量は **設定 > 重量単位** で kg または lb に切り替えられます。
 
 ## FreeLift を更新するには？
 
