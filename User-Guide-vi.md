@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng
 
-**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · Tiếng Việt · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi)
+**Ngôn ngữ:** [English](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · Tiếng Việt · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi) · [தமிழ்](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ta)
 
 Hướng dẫn này mô tả bốn tab của FreeLift, từ lần đầu mở ứng dụng đến sao lưu.
 
@@ -218,7 +218,7 @@ Tab **Lịch sử** tập hợp tiến độ của bạn ở một nơi.
   <sub>Tab Cài đặt: ngôn ngữ, đơn vị tạ, thời gian nghỉ và phản hồi buổi tập.</sub>
 </p>
 
-- **Ngôn ngữ:** English và 한국어 có sẵn; các ngôn ngữ khác, kể cả Tiếng Việt, tiếng Nhật và tiếng Hindi, được tải từ GitHub cùng mẫu chương trình có sẵn đã bản địa hóa. Nhấn dòng ngôn ngữ để mở bảng chọn có tìm kiếm. Chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại, hoặc chọn **Tìm thêm ngôn ngữ** để lấy danh sách từ GitHub và tải, cập nhật hoặc xóa gói ngôn ngữ. Chương trình có sẵn tự chuyển theo ngôn ngữ; chương trình tự tạo giữ nguyên. Gói đã tải được lưu trên điện thoại và hoạt động ngoại tuyến. Xóa gói đang dùng sẽ trở về Theo ngôn ngữ hệ thống. Nếu ngôn ngữ điện thoại không được hỗ trợ, ứng dụng dùng tiếng Anh.
+- **Ngôn ngữ:** English và 한국어 có sẵn; các ngôn ngữ khác, kể cả Tiếng Việt, tiếng Nhật, tiếng Hindi và tiếng Tamil, được tải từ GitHub cùng mẫu chương trình có sẵn đã bản địa hóa. Nhấn dòng ngôn ngữ để mở bảng chọn có tìm kiếm. Chọn **Theo ngôn ngữ hệ thống** để dùng ngôn ngữ điện thoại, hoặc chọn **Tìm thêm ngôn ngữ** để lấy danh sách từ GitHub và tải, cập nhật hoặc xóa gói ngôn ngữ. Chương trình có sẵn tự chuyển theo ngôn ngữ; chương trình tự tạo giữ nguyên. Gói đã tải được lưu trên điện thoại và hoạt động ngoại tuyến. Xóa gói đang dùng sẽ trở về Theo ngôn ngữ hệ thống. Nếu ngôn ngữ điện thoại không được hỗ trợ, ứng dụng dùng tiếng Anh.
 - **Đơn vị tạ:** kg hoặc lb. Thay đổi áp dụng cho mức tạ, mức tăng và máy tính.
 - **Thời gian nghỉ mặc định:** chọn thời gian hẹn giờ nghỉ chạy sau mỗi hiệp.
 - **Phản hồi buổi tập:** bật hoặc tắt **Âm báo hết nghỉ** và **Hiệu ứng chúc mừng khi xong buổi** (pháo giấy và âm thanh cổ vũ). Pháo giấy cần bật hoạt ảnh hệ thống; âm thanh cổ vũ vẫn phát khi hoạt ảnh hệ thống đang tắt.

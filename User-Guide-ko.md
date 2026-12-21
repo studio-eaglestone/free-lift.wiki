@@ -1,6 +1,6 @@
 # 사용 안내
 
-**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi)
+**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi) · [தமிழ்](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ta)
 
 이 안내는 FreeLift의 첫 실행부터 백업까지 네 개 탭을 설명합니다.
 
@@ -218,7 +218,7 @@ FreeLift의 훈련 스타일은 공식 표준이 아니라 실용적인 진행 �
   <sub>설정 탭: 언어, 무게 단위, 휴식 시간, 운동 피드백.</sub>
 </p>
 
-- **언어:** English와 한국어가 기본으로 들어 있고, Tiếng Việt, 日本語, 힌디어 등 다른 언어는 내장 프로그램 템플릿과 함께 GitHub에서 내려받습니다. 언어 줄을 누르면 검색할 수 있는 언어 선택 창이 열립니다. **시스템 언어 따르기**를 고르면 휴대폰 언어를 따릅니다. **더 많은 언어 검색**을 누르면 GitHub 목록을 받고 언어 팩을 내려받거나 업데이트하거나 삭제할 수 있습니다. 언어를 바꾸면 내장 프로그램이 자동으로 바뀌며 직접 만든 프로그램은 그대로 남습니다. 앱 문구나 템플릿이 바뀌면 업데이트가 표시됩니다. 내려받은 팩은 휴대폰에 저장되며 오프라인에서도 동작합니다. 사용 중인 팩을 삭제하면 시스템 언어 따르기로 돌아갑니다. 휴대폰 언어를 지원하지 않으면 영어를 씁니다.
+- **언어:** English와 한국어가 기본으로 들어 있고, Tiếng Việt, 日本語, 힌디어, 타밀어 등 다른 언어는 내장 프로그램 템플릿과 함께 GitHub에서 내려받습니다. 언어 줄을 누르면 검색할 수 있는 언어 선택 창이 열립니다. **시스템 언어 따르기**를 고르면 휴대폰 언어를 따릅니다. **더 많은 언어 검색**을 누르면 GitHub 목록을 받고 언어 팩을 내려받거나 업데이트하거나 삭제할 수 있습니다. 언어를 바꾸면 내장 프로그램이 자동으로 바뀌며 직접 만든 프로그램은 그대로 남습니다. 앱 문구나 템플릿이 바뀌면 업데이트가 표시됩니다. 내려받은 팩은 휴대폰에 저장되며 오프라인에서도 동작합니다. 사용 중인 팩을 삭제하면 시스템 언어 따르기로 돌아갑니다. 휴대폰 언어를 지원하지 않으면 영어를 씁니다.
 - **무게 단위:** kg 또는 lb. 무게 표시, 증량, 계산기에 바뀐 단위가 적용됩니다.
 - **기본 휴식 시간:** 세트 후 휴식 타이머 시간을 고릅니다.
 - **운동 피드백:** **휴식 타이머 소리**와 **운동 완료 축하 애니메이션**(색종이와 환호 소리)을 켜거나 끕니다. 색종이는 시스템 애니메이션이 켜져 있어야 보이며, 시스템 애니메이션이 꺼져 있어도 환호 소리는 재생됩니다.

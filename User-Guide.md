@@ -1,6 +1,6 @@
 # User Guide
 
-**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi)
+**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi) · [தமிழ்](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ta)
 
 This guide covers the four tabs in FreeLift, from first launch to backups.
 
@@ -218,7 +218,7 @@ The **History** tab collects your progress in one place.
   <sub>Settings tab: language, weight unit, rest time, and workout feedback.</sub>
 </p>
 
-- **Language:** English and 한국어 are built in; other languages, including Tiếng Việt, 日本語, and हिन्दी, are downloaded from GitHub with their localized built-in program templates. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language, or choose **Search for more languages** to get the GitHub list and download, update, or remove language packs. Built-in programs switch automatically with the language; custom programs stay unchanged. Updates appear when the app text or any template changes. Downloaded packs are stored on your phone and work offline. Removing the active pack returns to Follow system language. If the phone language has no language pack, the app uses English.
+- **Language:** English and 한국어 are built in; other languages, including Tiếng Việt, 日本語, हिन्दी, and தமிழ், are downloaded from GitHub with their localized built-in program templates. Tap the language row to open the searchable picker. Choose **Follow system language** to use your phone language, or choose **Search for more languages** to get the GitHub list and download, update, or remove language packs. Built-in programs switch automatically with the language; custom programs stay unchanged. Updates appear when the app text or any template changes. Downloaded packs are stored on your phone and work offline. Removing the active pack returns to Follow system language. If the phone language has no language pack, the app uses English.
 - **Weight unit:** kg or lb. This changes weights, weight increases, and the calculators.
 - **Default rest time:** choose how long the rest timer runs after a set.
 - **Workout feedback:** turn the **Rest timer sound** on or off, and turn the **Workout celebration animation** (confetti and cheer sound) on or off. Confetti also needs system animations enabled; the cheer sound still plays when system animations are off.
