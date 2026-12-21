@@ -1,6 +1,6 @@
 # 문제 해결
 
-**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-ja)
+**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-hi)
 
 ## "패키지가 기존 패키지와 충돌하여 앱이 설치되지 않음"
 

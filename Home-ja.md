@@ -1,6 +1,6 @@
 # FreeLift ユーザーマニュアル
 
-**言語:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · 日本語
+**言語:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Home) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · 日本語 · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi)
 
 FreeLift は Android 向けの無料・広告なしの筋力トレーニング記録アプリです。プログラム、セット、休憩タイマー、プレート計算機、進捗をスマートフォンに保存します。
 
@@ -16,6 +16,7 @@ FreeLift は Android 向けの無料・広告なしの筋力トレーニング�
 | 한국어 | [홈](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) |
 | Tiếng Việt | [Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) · [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) |
 | 日本語 | [ホーム](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [インストール](https://github.com/studio-eaglestone/free-lift/wiki/Install-ja) · [ユーザーガイド](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [よくある質問](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja) |
+| हिन्दी | [होम](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · [इंस्टॉल](https://github.com/studio-eaglestone/free-lift/wiki/Install-hi) · [उपयोग गाइड](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi) · [सामान्य प्रश्न](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-hi) |
 
 ## マニュアル目次
 
@@ -36,7 +37,7 @@ FreeLift は Android 向けの無料・広告なしの筋力トレーニング�
 ## 知っておきたいこと
 
 - FreeLift はオフラインで動作します。言語選択ツールで言語パックの検索やダウンロードを依頼したときだけネットワークを使い、GitHub にのみ接続してワークアウトやプロフィールのデータは送信しません。
-- 英語と韓国語は内蔵されています。ベトナム語、日本語などその他の言語は、確認後に言語選択ツールで GitHub からローカライズ済みの内蔵プログラムテンプレートと一緒にダウンロードされます。スマートフォンの言語に従うか、**設定 > 言語**で言語を選択できます。言語を変更すると内蔵プログラムは自動で更新され、カスタムプログラムは書いたとおりに残ります。未対応のスマートフォン言語では英語を使います。
+- 英語と韓国語は内蔵されています。ベトナム語、日本語、ヒンディー語などその他の言語は、確認後に言語選択ツールで GitHub からローカライズ済みの内蔵プログラムテンプレートと一緒にダウンロードされます。スマートフォンの言語に従うか、**設定 > 言語**で言語を選択できます。言語を変更すると内蔵プログラムは自動で更新され、カスタムプログラムは書いたとおりに残ります。未対応のスマートフォン言語では英語を使います。
 - **設定 > バックアップ**からいつでも JSON バックアップを書き出せます。バックアップには履歴とカスタムプログラムに加えて、設定も含まれます。
 - 休憩タイマーはボクシングベルの音を鳴らし、ワークアウト完了時には短い紙吹雪の演出と歓声が流れます。どちらも **設定 > ワークアウトのフィードバック**でオフにできます。
 - FreeLift は医療機器ではありません。痛みや持病がある場合は、プログラムを始める前に医師へ相談してください。

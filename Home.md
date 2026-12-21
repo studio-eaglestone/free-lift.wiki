@@ -1,6 +1,6 @@
 # FreeLift User Manual
 
-**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja)
+**Language:** English · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi)
 
 FreeLift is a free, ad-free strength training log for Android. It keeps your program, sets, rest timer, plate calculator, and progress on your phone.
 
@@ -16,6 +16,7 @@ There is no account. There are no ads. No network is used unless you ask to sear
 | 한국어 | [홈](https://github.com/studio-eaglestone/free-lift/wiki/Home-ko) · [설치](https://github.com/studio-eaglestone/free-lift/wiki/Install-ko) · [사용 안내](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ko) · [자주 묻는 질문](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ko) |
 | Tiếng Việt | [Trang chính](https://github.com/studio-eaglestone/free-lift/wiki/Home-vi) · [Cài đặt](https://github.com/studio-eaglestone/free-lift/wiki/Install-vi) · [Hướng dẫn sử dụng](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-vi) · [Câu hỏi thường gặp](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) |
 | 日本語 | [ホーム](https://github.com/studio-eaglestone/free-lift/wiki/Home-ja) · [インストール](https://github.com/studio-eaglestone/free-lift/wiki/Install-ja) · [ユーザーガイド](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-ja) · [よくある質問](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja) |
+| हिन्दी | [होम](https://github.com/studio-eaglestone/free-lift/wiki/Home-hi) · [इंस्टॉल](https://github.com/studio-eaglestone/free-lift/wiki/Install-hi) · [उपयोग गाइड](https://github.com/studio-eaglestone/free-lift/wiki/User-Guide-hi) · [सामान्य प्रश्न](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-hi) |
 
 ## Manual contents
 
@@ -36,7 +37,7 @@ There is no account. There are no ads. No network is used unless you ask to sear
 ## Good to know
 
 - FreeLift works offline. It uses the network only when you ask to search for or download a language pack in the language picker; it connects only to GitHub and sends no workout or profile data.
-- English and Korean are built in. Other languages, including Japanese and Vietnamese, are downloaded with their localized built-in program templates from GitHub in the language picker after you confirm. You can follow the phone language or choose a language in **Settings > Language**. Changing the language updates built-in programs automatically, while custom programs stay as you wrote them. Unsupported phone languages use English.
+- English and Korean are built in. Other languages, including Hindi, Japanese, and Vietnamese, are downloaded with their localized built-in program templates from GitHub in the language picker after you confirm. You can follow the phone language or choose a language in **Settings > Language**. Changing the language updates built-in programs automatically, while custom programs stay as you wrote them. Unsupported phone languages use English.
 - You can export a JSON backup at any time from **Settings > Backup**. Backups include your settings as well as your history and custom programs.
 - The rest timer plays a boxing-bell sound, and finishing a workout shows a short confetti celebration with a cheer sound. You can turn both off in **Settings > Workout feedback**.
 - FreeLift is not a medical device. Talk to a doctor before you start a program if you have pain or a health condition.

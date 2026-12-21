@@ -1,6 +1,6 @@
 # 자주 묻는 질문
 
-**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja)
+**언어:** [English](https://github.com/studio-eaglestone/free-lift/wiki/FAQ) · 한국어 · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-vi) · [日本語](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-ja) · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/FAQ-hi)
 
 ## FreeLift는 무료인가요?
 
@@ -53,7 +53,7 @@ FreeLift 백업은 지금 저장된 데이터를 백업 내용으로 바꿉니�
 
 ## 어떤 언어와 단위를 지원하나요?
 
-FreeLift에는 한국어와 영어가 기본으로 들어 있습니다. 베트남어, 일본어 등 다른 언어는 **설정 > 언어**의 언어 선택 창에서 GitHub의 내장 프로그램 템플릿과 함께 내려받습니다. 언어 선택 창에서 로컬 목록을 검색하거나 **더 많은 언어 검색**을 확인해 GitHub 목록을 받고 언어 팩을 내려받을 수 있습니다. 언어를 바꾸면 내장 프로그램이 자동으로 바뀌며 직접 만든 프로그램은 그대로 남습니다. 내려받은 팩은 오프라인에서 동작하며 선택 창에서 삭제할 수 있고, 사용 중인 팩을 삭제하면 시스템 언어 따르기로 돌아갑니다. **시스템 언어 따르기**를 골라 휴대폰 언어를 따를 수도 있습니다. 휴대폰 언어를 지원하지 않으면 영어를 씁니다. 무게는 **설정 > 무게 단위**에서 kg 또는 lb로 표시할 수 있습니다.
+FreeLift에는 한국어와 영어가 기본으로 들어 있습니다. 베트남어, 일본어, 힌디어 등 다른 언어는 **설정 > 언어**의 언어 선택 창에서 GitHub의 내장 프로그램 템플릿과 함께 내려받습니다. 언어 선택 창에서 로컬 목록을 검색하거나 **더 많은 언어 검색**을 확인해 GitHub 목록을 받고 언어 팩을 내려받을 수 있습니다. 언어를 바꾸면 내장 프로그램이 자동으로 바뀌며 직접 만든 프로그램은 그대로 남습니다. 내려받은 팩은 오프라인에서 동작하며 선택 창에서 삭제할 수 있고, 사용 중인 팩을 삭제하면 시스템 언어 따르기로 돌아갑니다. **시스템 언어 따르기**를 골라 휴대폰 언어를 따를 수도 있습니다. 휴대폰 언어를 지원하지 않으면 영어를 씁니다. 무게는 **설정 > 무게 단위**에서 kg 또는 lb로 표시할 수 있습니다.
 
 ## FreeLift를 업데이트하려면?
 

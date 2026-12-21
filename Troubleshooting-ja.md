@@ -1,6 +1,6 @@
 # トラブルシューティング
 
-**言語:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-vi) · 日本語
+**言語:** [English](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting) · [한국어](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-ko) · [Tiếng Việt](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-vi) · 日本語 · [हिन्दी](https://github.com/studio-eaglestone/free-lift/wiki/Troubleshooting-hi)
 
 ## 「アプリが既存のパッケージと競合するためインストールされません」
 
